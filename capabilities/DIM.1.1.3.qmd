@@ -1,0 +1,31 @@
+---
+title: "DIM.1.1.3 Legacy Messaging Support"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.1.1.3  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Interoperability](../capabilities/DIM.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain and manage legacy messaging interfaces such as HL7 v2 during transition to modern standards.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Acquisition and Integration > Interoperability > Legacy Messaging Support`
+
+## Source metadata
+
+- **EA key:** `CSVA9E94020`
+- **Parent EA key:** `CSV0AE91E48`
+

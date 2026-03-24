@@ -1,0 +1,33 @@
+---
+title: "PEI.2 Service Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.2  
+**Level:** 2  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner and Ecosystem Integration](../capabilities/PEI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to join up care across traditionally separate domains: acute, community, and primary; health and social care; preventative and public health.
+
+## Child capabilities
+
+- [PEI.2.1 Acute Community Primary Integration](../capabilities/PEI.2.1.qmd)
+- [PEI.2.2 Health and Social Care Integration](../capabilities/PEI.2.2.qmd)
+- [PEI.2.3 Preventative and Public Health Integration](../capabilities/PEI.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Service Integration`
+
+## Source metadata
+
+- **EA key:** `CSVD7B1364A`
+- **Parent EA key:** `CSVBCBA71AF`
+

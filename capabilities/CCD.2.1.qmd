@@ -1,0 +1,31 @@
+---
+title: "CCD.2.1 Care Plan Creation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.2.1  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Plan Management](../capabilities/CCD.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to produce structured care plans capturing goals, interventions, escalation criteria, and responsibilities.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Care Plan Management > Care Plan Creation`
+
+## Source metadata
+
+- **EA key:** `CSV7AA47E5C`
+- **Parent EA key:** `CSVBD976142`
+

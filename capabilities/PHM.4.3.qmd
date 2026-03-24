@@ -1,0 +1,31 @@
+---
+title: "PHM.4.3 Outcomes Monitoring at Population Level"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.4.3  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Population Monitoring](../capabilities/PHM.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to measure and report on population-level health outcomes against defined indicators.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Population Monitoring > Outcomes Monitoring at Population Level`
+
+## Source metadata
+
+- **EA key:** `CSV8869E053`
+- **Parent EA key:** `CSVC3492249`
+

@@ -1,0 +1,33 @@
+---
+title: "WTE.3 Workforce Development"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.3  
+**Level:** 2  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce and Team Enablement](../capabilities/WTE.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to develop the skills, digital competencies, and professional capabilities of the neighbourhood health workforce.
+
+## Child capabilities
+
+- [WTE.3.1 Training and Education](../capabilities/WTE.3.1.qmd)
+- [WTE.3.2 Digital Capability Development](../capabilities/WTE.3.2.qmd)
+- [WTE.3.3 Role Evolution](../capabilities/WTE.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Development`
+
+## Source metadata
+
+- **EA key:** `CSV6D759C93`
+- **Parent EA key:** `CSV3797E9C3`
+

@@ -1,0 +1,33 @@
+---
+title: "CRA.4 Resource Optimisation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.4  
+**Level:** 2  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Commissioning and Resource Allocation](../capabilities/CRA.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to plan capacity, balance supply against demand, and prioritise investment for maximum impact.
+
+## Child capabilities
+
+- [CRA.4.1 Service Capacity Planning](../capabilities/CRA.4.1.qmd)
+- [CRA.4.2 Demand vs Supply Balancing](../capabilities/CRA.4.2.qmd)
+- [CRA.4.3 Investment Prioritisation](../capabilities/CRA.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Resource Optimisation`
+
+## Source metadata
+
+- **EA key:** `CSV4A215FCA`
+- **Parent EA key:** `CSVEB46ECD1`
+

@@ -1,0 +1,31 @@
+---
+title: "AN.4.3 Assisted Navigation for Complex Needs"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.4.3  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Service Navigation](../capabilities/AN.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to provide personalised navigation support for patients with complex needs who require help accessing multiple services.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Service Navigation > Assisted Navigation for Complex Needs`
+
+## Source metadata
+
+- **EA key:** `CSV6A99D8A9`
+- **Parent EA key:** `CSV7FEB42EE`
+

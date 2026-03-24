@@ -1,0 +1,31 @@
+---
+title: "AN.3.1 Referral Creation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.3.1  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Referral Management](../capabilities/AN.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to generate structured referrals containing sufficient clinical and administrative information for the receiving service.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Referral Management > Referral Creation`
+
+## Source metadata
+
+- **EA key:** `CSV214B5333`
+- **Parent EA key:** `CSV93076A7A`
+

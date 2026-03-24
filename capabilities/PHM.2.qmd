@@ -1,0 +1,33 @@
+---
+title: "PHM.2 Risk Stratification"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.2  
+**Level:** 2  
+**Domain:** Population Health Management  
+**Parent:** [Population Health Management](../capabilities/PHM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to identify individuals at highest risk of deterioration or hospitalisation using validated algorithms applied to integrated data.
+
+## Child capabilities
+
+- [PHM.2.1 Risk Model Definition](../capabilities/PHM.2.1.qmd)
+- [PHM.2.2 Risk Scoring and Segmentation](../capabilities/PHM.2.2.qmd)
+- [PHM.2.3 Identification of High-Risk Individuals](../capabilities/PHM.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Risk Stratification`
+
+## Source metadata
+
+- **EA key:** `CSV4B81A5E4`
+- **Parent EA key:** `CSV1D2E508C`
+

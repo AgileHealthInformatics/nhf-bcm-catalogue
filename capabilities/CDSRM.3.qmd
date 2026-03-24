@@ -1,0 +1,33 @@
+---
+title: "CDSRM.3 Safety Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.3  
+**Level:** 2  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Clinical Decision Support and Risk Management](../capabilities/CDSRM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to monitor clinical safety, detect incidents, and implement risk mitigation actions across neighbourhood services.
+
+## Child capabilities
+
+- [CDSRM.3.1 Clinical Safety Monitoring](../capabilities/CDSRM.3.1.qmd)
+- [CDSRM.3.2 Incident Detection](../capabilities/CDSRM.3.2.qmd)
+- [CDSRM.3.3 Risk Mitigation Actions](../capabilities/CDSRM.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Safety Management`
+
+## Source metadata
+
+- **EA key:** `CSV5984CDFB`
+- **Parent EA key:** `CSV90ADCF86`
+

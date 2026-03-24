@@ -1,0 +1,31 @@
+---
+title: "DIM.6.2 Operational Reporting"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.6.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Information Presentation](../capabilities/DIM.6.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to generate operational reports supporting day-to-day management of neighbourhood services.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Information Presentation > Operational Reporting`
+
+## Source metadata
+
+- **EA key:** `CSVC247E760`
+- **Parent EA key:** `CSVD880596B`
+

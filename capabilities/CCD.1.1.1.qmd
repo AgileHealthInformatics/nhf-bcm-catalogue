@@ -1,0 +1,31 @@
+---
+title: "CCD.1.1.1 Team Composition Design"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.1.1.1  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [MDT Formation and Management](../capabilities/CCD.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to determine the professional roles and organisational representation required within an integrated neighbourhood team for a given population.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Integrated Neighbourhood Team Operation > MDT Formation and Management > Team Composition Design`
+
+## Source metadata
+
+- **EA key:** `CSV19C7BD14`
+- **Parent EA key:** `CSV19947D6A`
+

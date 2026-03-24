@@ -1,0 +1,33 @@
+---
+title: "CCD.2 Care Plan Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.2  
+**Level:** 2  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Coordination and Delivery](../capabilities/CCD.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to create, align, review, and update care plans shared across multiple organisations and interpreted consistently.
+
+## Child capabilities
+
+- [CCD.2.1 Care Plan Creation](../capabilities/CCD.2.1.qmd)
+- [CCD.2.2 Multi-Organisation Care Plan Alignment](../capabilities/CCD.2.2.qmd)
+- [CCD.2.3 Care Plan Review and Update](../capabilities/CCD.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Care Plan Management`
+
+## Source metadata
+
+- **EA key:** `CSVBD976142`
+- **Parent EA key:** `CSVE6ACB58C`
+

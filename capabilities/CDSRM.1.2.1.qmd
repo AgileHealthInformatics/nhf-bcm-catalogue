@@ -1,0 +1,31 @@
+---
+title: "CDSRM.1.2.1 Alert Threshold Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.2.1  
+**Level:** 4  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Alerts and Prompts](../capabilities/CDSRM.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define, maintain, and adjust the thresholds that trigger clinical alerts, managing sensitivity and alert fatigue.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > Alerts and Prompts > Alert Threshold Management`
+
+## Source metadata
+
+- **EA key:** `CSV47AE8732`
+- **Parent EA key:** `CSVB094D76B`
+

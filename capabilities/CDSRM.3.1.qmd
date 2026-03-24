@@ -1,0 +1,31 @@
+---
+title: "CDSRM.3.1 Clinical Safety Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.3.1  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Safety Management](../capabilities/CDSRM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain surveillance of clinical safety indicators, identifying patterns that may indicate systemic risk.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Safety Management > Clinical Safety Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSV5694DF7B`
+- **Parent EA key:** `CSV5984CDFB`
+

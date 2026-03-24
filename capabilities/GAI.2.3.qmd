@@ -1,0 +1,31 @@
+---
+title: "GAI.2.3 Privacy Impact Assessment"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.2.3  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Information Governance](../capabilities/GAI.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct privacy impact assessments for new or changed data processing activities.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Information Governance > Privacy Impact Assessment`
+
+## Source metadata
+
+- **EA key:** `CSVA6E2D1CA`
+- **Parent EA key:** `CSV80A95E3B`
+

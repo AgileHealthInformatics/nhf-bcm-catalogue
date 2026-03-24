@@ -1,0 +1,33 @@
+---
+title: "WTE.2 Team Collaboration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.2  
+**Level:** 2  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce and Team Enablement](../capabilities/WTE.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to support effective day-to-day collaboration within multi-disciplinary neighbourhood teams.
+
+## Child capabilities
+
+- [WTE.2.1 MDT Communication](../capabilities/WTE.2.1.qmd)
+- [WTE.2.2 Shared Task Management](../capabilities/WTE.2.2.qmd)
+- [WTE.2.3 Workflow Coordination](../capabilities/WTE.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Team Collaboration`
+
+## Source metadata
+
+- **EA key:** `CSV04E4749F`
+- **Parent EA key:** `CSV3797E9C3`
+

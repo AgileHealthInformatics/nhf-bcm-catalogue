@@ -1,0 +1,31 @@
+---
+title: "WTE.3.2 Digital Capability Development"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.3.2  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce Development](../capabilities/WTE.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to build the digital literacy and analytical skills of neighbourhood teams.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Development > Digital Capability Development`
+
+## Source metadata
+
+- **EA key:** `CSV38C688DD`
+- **Parent EA key:** `CSV6D759C93`
+

@@ -1,0 +1,31 @@
+---
+title: "PEI.3.2 Shared Accountability Models"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.3.2  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner Governance](../capabilities/PEI.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define accountability arrangements where multiple organisations share responsibility for outcomes.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Partner Governance > Shared Accountability Models`
+
+## Source metadata
+
+- **EA key:** `CSVA6F38F6D`
+- **Parent EA key:** `CSV04C416D8`
+

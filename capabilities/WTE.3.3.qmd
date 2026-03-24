@@ -1,0 +1,31 @@
+---
+title: "WTE.3.3 Role Evolution"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.3.3  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce Development](../capabilities/WTE.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to adapt professional roles and scope of practice as neighbourhood health models mature.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Development > Role Evolution`
+
+## Source metadata
+
+- **EA key:** `CSV32AB0EBA`
+- **Parent EA key:** `CSV6D759C93`
+

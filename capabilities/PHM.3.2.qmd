@@ -1,0 +1,31 @@
+---
+title: "PHM.3.2 Preventative Intervention Design"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.3.2  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Preventative Care Management](../capabilities/PHM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to specify structured preventative programmes for priority cohorts, grounded in clinical evidence.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Preventative Care Management > Preventative Intervention Design`
+
+## Source metadata
+
+- **EA key:** `CSV4DB4F654`
+- **Parent EA key:** `CSV9A8B2DAF`
+

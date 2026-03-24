@@ -1,0 +1,32 @@
+---
+title: "DIM.3.4 Metadata Registry Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.4  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Semantic and Metadata Management](../capabilities/DIM.3.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to operate a registry recording authoritative definitions, relationships, and provenance for neighbourhood data elements.
+
+## Child capabilities
+
+- [DIM.3.4.1 Registry Curation and Stewardship](../capabilities/DIM.3.4.1.qmd)
+- [DIM.3.4.2 Registry Access and Discovery](../capabilities/DIM.3.4.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Metadata Registry Management`
+
+## Source metadata
+
+- **EA key:** `CSV6A0EB4DF`
+- **Parent EA key:** `CSVABF7539E`
+

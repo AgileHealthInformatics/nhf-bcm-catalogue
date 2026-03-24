@@ -1,0 +1,31 @@
+---
+title: "AN.1.2.2 Cross-System Record Linkage"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.2.2  
+**Level:** 4  
+**Domain:** Access and Navigation  
+**Parent:** [Registration and Identity Resolution](../capabilities/AN.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to link patient records across organisational systems reliably, even where local identifiers differ.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Registration and Identity Resolution > Cross-System Record Linkage`
+
+## Source metadata
+
+- **EA key:** `CSV4A32AF63`
+- **Parent EA key:** `CSVC0812475`
+

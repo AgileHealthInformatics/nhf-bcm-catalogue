@@ -1,0 +1,31 @@
+---
+title: "PHM.1.2.1 Register Currency Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.2.1  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Maintain Population Registers](../capabilities/PHM.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure that population registers reflect current clinical status through timely ingestion of data from source systems.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Maintain Population Registers > Register Currency Management`
+
+## Source metadata
+
+- **EA key:** `CSVB98B216D`
+- **Parent EA key:** `CSVC3640822`
+

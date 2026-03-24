@@ -1,0 +1,33 @@
+---
+title: "DIM.4 Data Sharing and Access Control"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.4  
+**Level:** 2  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data and Intelligence Management](../capabilities/DIM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to manage data access, handle consent, and enable secure exchange within legal and ethical frameworks.
+
+## Child capabilities
+
+- [DIM.4.1 Data Access Management](../capabilities/DIM.4.1.qmd)
+- [DIM.4.2 Consent and Permissions Handling](../capabilities/DIM.4.2.qmd)
+- [DIM.4.3 Secure Data Exchange](../capabilities/DIM.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Sharing and Access Control`
+
+## Source metadata
+
+- **EA key:** `CSV96C46A4E`
+- **Parent EA key:** `CSV751E39E3`
+

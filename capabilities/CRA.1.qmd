@@ -1,0 +1,33 @@
+---
+title: "CRA.1 Population-Based Commissioning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.1  
+**Level:** 2  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Commissioning and Resource Allocation](../capabilities/CRA.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to assess population health needs, design service models, and allocate budgets based on neighbourhood population requirements.
+
+## Child capabilities
+
+- [CRA.1.1 Population Needs Assessment](../capabilities/CRA.1.1.qmd)
+- [CRA.1.2 Service Model Design](../capabilities/CRA.1.2.qmd)
+- [CRA.1.3 Budget Allocation](../capabilities/CRA.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Population-Based Commissioning`
+
+## Source metadata
+
+- **EA key:** `CSV07ACE232`
+- **Parent EA key:** `CSVEB46ECD1`
+

@@ -1,0 +1,32 @@
+---
+title: "CDSRM.1.3 AI-Assisted Decision Support"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.3  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Decision Support](../capabilities/CDSRM.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to apply AI and machine learning models to clinical data to generate recommendations for clinician review.
+
+## Child capabilities
+
+- [CDSRM.1.3.1 AI Model Governance](../capabilities/CDSRM.1.3.1.qmd)
+- [CDSRM.1.3.2 AI Explainability and Transparency](../capabilities/CDSRM.1.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > AI-Assisted Decision Support`
+
+## Source metadata
+
+- **EA key:** `CSV0A72DD5F`
+- **Parent EA key:** `CSV51BC84CE`
+

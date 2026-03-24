@@ -1,0 +1,31 @@
+---
+title: "GAI.1.2 Operational Policy Enforcement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.1.2  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Clinical and Operational Governance](../capabilities/GAI.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure that operational policies are implemented consistently across neighbourhood services.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Clinical and Operational Governance > Operational Policy Enforcement`
+
+## Source metadata
+
+- **EA key:** `CSV15B91068`
+- **Parent EA key:** `CSV30AC618A`
+

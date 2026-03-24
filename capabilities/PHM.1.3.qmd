@@ -1,0 +1,31 @@
+---
+title: "PHM.1.3 Manage Inclusion and Exclusion Criteria"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.3  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Cohort Definition and Management](../capabilities/PHM.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define and apply rules governing which individuals are included in or excluded from specific cohorts consistently across organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Manage Inclusion and Exclusion Criteria`
+
+## Source metadata
+
+- **EA key:** `CSV4A6E7B80`
+- **Parent EA key:** `CSVC56D8A8F`
+

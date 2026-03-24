@@ -1,0 +1,31 @@
+---
+title: "PEI.1.2.1 Health and Social Care Data Bridging"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.2.1  
+**Level:** 4  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Local Authority Integration](../capabilities/PEI.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to bridge the different data regimes, terminologies, and information cultures of health and social care at the operational level.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > Local Authority Integration > Health and Social Care Data Bridging`
+
+## Source metadata
+
+- **EA key:** `CSVC75552CD`
+- **Parent EA key:** `CSVC513A914`
+

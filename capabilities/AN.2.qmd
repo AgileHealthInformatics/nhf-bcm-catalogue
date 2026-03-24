@@ -1,0 +1,33 @@
+---
+title: "AN.2 Triage and Routing"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.2  
+**Level:** 2  
+**Domain:** Access and Navigation  
+**Parent:** [Access and Navigation](../capabilities/AN.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to assess the urgency and nature of patient need at the point of contact and direct them to the appropriate service.
+
+## Child capabilities
+
+- [AN.2.1 Clinical Triage](../capabilities/AN.2.1.qmd)
+- [AN.2.2 Administrative Triage](../capabilities/AN.2.2.qmd)
+- [AN.2.3 Demand Management](../capabilities/AN.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Triage and Routing`
+
+## Source metadata
+
+- **EA key:** `CSV827D259F`
+- **Parent EA key:** `CSVD3FEC53A`
+

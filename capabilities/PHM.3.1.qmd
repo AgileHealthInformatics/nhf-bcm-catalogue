@@ -1,0 +1,31 @@
+---
+title: "PHM.3.1 Proactive Outreach Planning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.3.1  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Preventative Care Management](../capabilities/PHM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to identify individuals who would benefit from early intervention and to design structured outreach plans.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Preventative Care Management > Proactive Outreach Planning`
+
+## Source metadata
+
+- **EA key:** `CSV79F892E2`
+- **Parent EA key:** `CSV9A8B2DAF`
+

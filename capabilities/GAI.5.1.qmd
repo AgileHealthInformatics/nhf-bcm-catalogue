@@ -1,0 +1,31 @@
+---
+title: "GAI.5.1 Feedback Loops"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.5.1  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Continuous Improvement](../capabilities/GAI.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to capture and act on feedback from patients, staff, and partners through structured mechanisms.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Continuous Improvement > Feedback Loops`
+
+## Source metadata
+
+- **EA key:** `CSV66AC5286`
+- **Parent EA key:** `CSV25EF24B6`
+

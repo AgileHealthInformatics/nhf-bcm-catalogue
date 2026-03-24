@@ -1,0 +1,31 @@
+---
+title: "WTE.4.1 Workload Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.4.1  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Staff Experience Management](../capabilities/WTE.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to monitor workload distribution, identifying unsustainable patterns before they affect wellbeing or care quality.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Staff Experience Management > Workload Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSV47A6591F`
+- **Parent EA key:** `CSV9460E65B`
+

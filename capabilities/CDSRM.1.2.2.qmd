@@ -1,0 +1,31 @@
+---
+title: "CDSRM.1.2.2 Alert Delivery and Acknowledgement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.2.2  
+**Level:** 4  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Alerts and Prompts](../capabilities/CDSRM.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to deliver alerts to the appropriate clinician and to track acknowledgement and action taken.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > Alerts and Prompts > Alert Delivery and Acknowledgement`
+
+## Source metadata
+
+- **EA key:** `CSV5B6371D5`
+- **Parent EA key:** `CSVB094D76B`
+

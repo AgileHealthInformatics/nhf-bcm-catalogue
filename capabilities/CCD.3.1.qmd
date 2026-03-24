@@ -1,0 +1,31 @@
+---
+title: "CCD.3.1 Responsible Clinician Identification"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.3.1  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Responsibility and Continuity Management](../capabilities/CCD.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to determine unambiguously which clinician holds primary responsibility for a patient's care at any given time.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Responsibility and Continuity Management > Responsible Clinician Identification`
+
+## Source metadata
+
+- **EA key:** `CSVF47243F8`
+- **Parent EA key:** `CSV9500D14D`
+

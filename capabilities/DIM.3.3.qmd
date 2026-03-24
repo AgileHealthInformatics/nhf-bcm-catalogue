@@ -1,0 +1,31 @@
+---
+title: "DIM.3.3 Value Set and Code Set Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.3  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Semantic and Metadata Management](../capabilities/DIM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define, publish, and maintain value sets and code sets used across neighbourhood systems.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Value Set and Code Set Management`
+
+## Source metadata
+
+- **EA key:** `CSV3AA93060`
+- **Parent EA key:** `CSVABF7539E`
+

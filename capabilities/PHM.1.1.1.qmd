@@ -1,0 +1,31 @@
+---
+title: "PHM.1.1.1 Frailty Cohort Definition"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.1.1  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Define Priority Populations](../capabilities/PHM.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define the frailty cohort using validated instruments such as the electronic Frailty Index and the Clinical Frailty Scale, with agreed severity thresholds.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Define Priority Populations > Frailty Cohort Definition`
+
+## Source metadata
+
+- **EA key:** `CSVA2C7E693`
+- **Parent EA key:** `CSV87D47015`
+

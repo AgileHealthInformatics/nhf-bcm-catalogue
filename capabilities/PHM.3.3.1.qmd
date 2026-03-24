@@ -1,0 +1,31 @@
+---
+title: "PHM.3.3.1 Intervention Delivery Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.3.3.1  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Early Intervention Tracking](../capabilities/PHM.3.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to track whether planned outreach and preventative interventions are being delivered to the intended recipients.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Preventative Care Management > Early Intervention Tracking > Intervention Delivery Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSV26AB6F80`
+- **Parent EA key:** `CSV36CBE7EC`
+

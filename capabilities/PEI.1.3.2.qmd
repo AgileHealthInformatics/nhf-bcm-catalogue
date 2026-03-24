@@ -1,0 +1,31 @@
+---
+title: "PEI.1.3.2 VCSE Referral and Feedback"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.3.2  
+**Level:** 4  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [VCSE Engagement](../capabilities/PEI.1.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to refer patients to VCSE services and to receive feedback on engagement and outcomes.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > VCSE Engagement > VCSE Referral and Feedback`
+
+## Source metadata
+
+- **EA key:** `CSV7BBF2DFC`
+- **Parent EA key:** `CSVFC085551`
+

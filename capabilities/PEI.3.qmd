@@ -1,0 +1,33 @@
+---
+title: "PEI.3 Partner Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.3  
+**Level:** 2  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner and Ecosystem Integration](../capabilities/PEI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to establish and sustain joint decision-making, shared accountability, and formal partnership agreements.
+
+## Child capabilities
+
+- [PEI.3.1 Joint Decision-Making Structures](../capabilities/PEI.3.1.qmd)
+- [PEI.3.2 Shared Accountability Models](../capabilities/PEI.3.2.qmd)
+- [PEI.3.3 Partnership Agreements](../capabilities/PEI.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Partner Governance`
+
+## Source metadata
+
+- **EA key:** `CSV04C416D8`
+- **Parent EA key:** `CSVBCBA71AF`
+

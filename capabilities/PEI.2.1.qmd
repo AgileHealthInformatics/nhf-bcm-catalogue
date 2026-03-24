@@ -1,0 +1,31 @@
+---
+title: "PEI.2.1 Acute Community Primary Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.2.1  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Service Integration](../capabilities/PEI.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to operate acute, community, and primary care as a coherent whole with shared information and coordinated pathways.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Service Integration > Acute Community Primary Integration`
+
+## Source metadata
+
+- **EA key:** `CSV8FF61F73`
+- **Parent EA key:** `CSVD7B1364A`
+

@@ -1,0 +1,39 @@
+---
+title: "NHF Neighbourhood Health Framework"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** NHF  
+**Level:** 0  
+**Domain:** Neighbourhood Health Framework  
+**Parent:** None  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The overarching set of business capabilities required to deliver neighbourhood-level health services across England, constructed around enduring capability rather than organisational form.
+
+## Child capabilities
+
+- [AN Access and Navigation](../capabilities/AN.qmd)
+- [CCD Care Coordination and Delivery](../capabilities/CCD.qmd)
+- [CDSRM Clinical Decision Support and Risk Management](../capabilities/CDSRM.qmd)
+- [CRA Commissioning and Resource Allocation](../capabilities/CRA.qmd)
+- [DIM Data and Intelligence Management](../capabilities/DIM.qmd)
+- [GAI Governance Assurance and Improvement](../capabilities/GAI.qmd)
+- [PEI Partner and Ecosystem Integration](../capabilities/PEI.qmd)
+- [PHM Population Health Management](../capabilities/PHM.qmd)
+- [WTE Workforce and Team Enablement](../capabilities/WTE.qmd)
+
+## Path
+
+`Neighbourhood Health Framework`
+
+## Source metadata
+
+- **EA key:** `CSV6F3E7788`
+- **Parent EA key:** ``
+

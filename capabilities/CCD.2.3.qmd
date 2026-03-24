@@ -1,0 +1,31 @@
+---
+title: "CCD.2.3 Care Plan Review and Update"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.2.3  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Plan Management](../capabilities/CCD.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct structured reviews of care plans at appropriate intervals and following significant clinical events.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Care Plan Management > Care Plan Review and Update`
+
+## Source metadata
+
+- **EA key:** `CSV33176963`
+- **Parent EA key:** `CSVBD976142`
+

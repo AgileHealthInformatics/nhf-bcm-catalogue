@@ -1,0 +1,31 @@
+---
+title: "DIM.3.4.2 Registry Access and Discovery"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.4.2  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Metadata Registry Management](../capabilities/DIM.3.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to make registry content discoverable and accessible to clinical, analytical, and technical users across the neighbourhood.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Metadata Registry Management > Registry Access and Discovery`
+
+## Source metadata
+
+- **EA key:** `CSV636F50A4`
+- **Parent EA key:** `CSV6A0EB4DF`
+

@@ -1,0 +1,31 @@
+---
+title: "AN.3.2 Referral Routing and Tracking"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.3.2  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Referral Management](../capabilities/AN.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to direct referrals to the appropriate service and track their progress from submission to resolution.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Referral Management > Referral Routing and Tracking`
+
+## Source metadata
+
+- **EA key:** `CSV29172AC7`
+- **Parent EA key:** `CSV93076A7A`
+

@@ -1,0 +1,31 @@
+---
+title: "CCD.5.1 Discharge Planning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.5.1  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Discharge and Step-Down Coordination](../capabilities/CCD.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to prepare structured discharge plans that anticipate ongoing care needs and coordinate post-discharge services.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Discharge and Step-Down Coordination > Discharge Planning`
+
+## Source metadata
+
+- **EA key:** `CSVE5824239`
+- **Parent EA key:** `CSV824ACE64`
+

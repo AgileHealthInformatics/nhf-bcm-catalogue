@@ -1,0 +1,31 @@
+---
+title: "AN.1.1.1 Digital Access"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.1.1  
+**Level:** 4  
+**Domain:** Access and Navigation  
+**Parent:** [Multi-Channel Access](../capabilities/AN.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to provide online and app-based access to neighbourhood services, including appointment booking, messaging, and self-management tools.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Multi-Channel Access > Digital Access`
+
+## Source metadata
+
+- **EA key:** `CSVE4AC173A`
+- **Parent EA key:** `CSVA004DE33`
+

@@ -1,0 +1,33 @@
+---
+title: "WTE.1 Workforce Planning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.1  
+**Level:** 2  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce and Team Enablement](../capabilities/WTE.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to forecast demand, plan skill mixes, and ensure sufficient capacity to deliver neighbourhood health services.
+
+## Child capabilities
+
+- [WTE.1.1 Workforce Demand Forecasting](../capabilities/WTE.1.1.qmd)
+- [WTE.1.2 Skill Mix Planning](../capabilities/WTE.1.2.qmd)
+- [WTE.1.3 Workforce Capacity Planning](../capabilities/WTE.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Planning`
+
+## Source metadata
+
+- **EA key:** `CSV67FEFC30`
+- **Parent EA key:** `CSV3797E9C3`
+

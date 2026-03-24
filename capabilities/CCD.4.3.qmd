@@ -1,0 +1,31 @@
+---
+title: "CCD.4.3 Cross-Setting Continuity"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.4.3  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Episode and Pathway Management](../capabilities/CCD.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain informational and relational continuity as patients move between care settings.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Episode and Pathway Management > Cross-Setting Continuity`
+
+## Source metadata
+
+- **EA key:** `CSV7F6635B6`
+- **Parent EA key:** `CSV7E42BD43`
+

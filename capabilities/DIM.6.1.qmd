@@ -1,0 +1,31 @@
+---
+title: "DIM.6.1 Dashboards and Visualisation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.6.1  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Information Presentation](../capabilities/DIM.6.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to produce interactive dashboards and visualisations presenting complex information accessibly.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Information Presentation > Dashboards and Visualisation`
+
+## Source metadata
+
+- **EA key:** `CSV670CAD40`
+- **Parent EA key:** `CSVD880596B`
+

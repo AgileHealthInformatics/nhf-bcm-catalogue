@@ -1,0 +1,33 @@
+---
+title: "PHM.3 Preventative Care Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.3  
+**Level:** 2  
+**Domain:** Population Health Management  
+**Parent:** [Population Health Management](../capabilities/PHM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to plan, deliver, and track proactive interventions aimed at preventing deterioration in identified cohorts.
+
+## Child capabilities
+
+- [PHM.3.1 Proactive Outreach Planning](../capabilities/PHM.3.1.qmd)
+- [PHM.3.2 Preventative Intervention Design](../capabilities/PHM.3.2.qmd)
+- [PHM.3.3 Early Intervention Tracking](../capabilities/PHM.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Preventative Care Management`
+
+## Source metadata
+
+- **EA key:** `CSV9A8B2DAF`
+- **Parent EA key:** `CSV1D2E508C`
+

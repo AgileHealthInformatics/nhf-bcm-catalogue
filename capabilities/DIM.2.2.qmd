@@ -1,0 +1,31 @@
+---
+title: "DIM.2.2 Completeness and Timeliness Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.2.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Quality Management](../capabilities/DIM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to monitor whether datasets meet required levels of completeness and timeliness for their intended purposes.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Quality Management > Completeness and Timeliness Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSVD5EB6580`
+- **Parent EA key:** `CSV2B3920CD`
+

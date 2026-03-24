@@ -1,0 +1,31 @@
+---
+title: "PHM.2.2 Risk Scoring and Segmentation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.2.2  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Risk Stratification](../capabilities/PHM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to apply risk models operationally against population data to produce scored, segmented views for clinical prioritisation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Risk Stratification > Risk Scoring and Segmentation`
+
+## Source metadata
+
+- **EA key:** `CSVF7D18515`
+- **Parent EA key:** `CSV4B81A5E4`
+

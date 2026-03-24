@@ -1,0 +1,31 @@
+---
+title: "PEI.1.2.2 Joint Assessment Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.2.2  
+**Level:** 4  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Local Authority Integration](../capabilities/PEI.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct joint health and social care assessments that avoid duplication and produce a unified view of need.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > Local Authority Integration > Joint Assessment Coordination`
+
+## Source metadata
+
+- **EA key:** `CSVC2AB9328`
+- **Parent EA key:** `CSVC513A914`
+

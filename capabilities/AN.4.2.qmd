@@ -1,0 +1,31 @@
+---
+title: "AN.4.2 Pathway-Based Navigation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.4.2  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Service Navigation](../capabilities/AN.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to guide patients along clinically appropriate pathways using structured logic.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Service Navigation > Pathway-Based Navigation`
+
+## Source metadata
+
+- **EA key:** `CSV29B8B0B3`
+- **Parent EA key:** `CSV7FEB42EE`
+

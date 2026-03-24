@@ -1,0 +1,31 @@
+---
+title: "GAI.4.2 Performance Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.4.2  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Performance Management](../capabilities/GAI.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to track performance against defined indicators on an ongoing basis, triggering investigation where required.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Performance Management > Performance Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSV1CB98911`
+- **Parent EA key:** `CSV7B8B8141`
+

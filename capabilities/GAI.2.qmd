@@ -1,0 +1,33 @@
+---
+title: "GAI.2 Information Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.2  
+**Level:** 2  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Governance Assurance and Improvement](../capabilities/GAI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to ensure legal compliance with data protection, manage data sharing agreements, and conduct privacy impact assessments. Addresses whether data may be shared.
+
+## Child capabilities
+
+- [GAI.2.1 Legal Compliance](../capabilities/GAI.2.1.qmd)
+- [GAI.2.2 Data Sharing Agreements](../capabilities/GAI.2.2.qmd)
+- [GAI.2.3 Privacy Impact Assessment](../capabilities/GAI.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Information Governance`
+
+## Source metadata
+
+- **EA key:** `CSV80A95E3B`
+- **Parent EA key:** `CSV9BF1B0DD`
+

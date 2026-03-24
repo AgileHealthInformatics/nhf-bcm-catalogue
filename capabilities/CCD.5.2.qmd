@@ -1,0 +1,31 @@
+---
+title: "CCD.5.2 Post-Discharge Follow-up"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.5.2  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Discharge and Step-Down Coordination](../capabilities/CCD.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure patients receive timely follow-up from neighbourhood teams, reducing the risk of deterioration and readmission.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Discharge and Step-Down Coordination > Post-Discharge Follow-up`
+
+## Source metadata
+
+- **EA key:** `CSVDF4DECFE`
+- **Parent EA key:** `CSV824ACE64`
+

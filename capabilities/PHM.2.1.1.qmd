@@ -1,0 +1,31 @@
+---
+title: "PHM.2.1.1 Model Selection and Configuration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.2.1.1  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Risk Model Definition](../capabilities/PHM.2.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to evaluate and select risk models such as the electronic Frailty Index against local population characteristics and clinical requirements.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Risk Stratification > Risk Model Definition > Model Selection and Configuration`
+
+## Source metadata
+
+- **EA key:** `CSV51AEB283`
+- **Parent EA key:** `CSVC6B0D6BD`
+

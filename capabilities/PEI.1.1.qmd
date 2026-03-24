@@ -1,0 +1,31 @@
+---
+title: "PEI.1.1 NHS Provider Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.1  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Cross-Organisational Collaboration](../capabilities/PEI.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to coordinate service delivery across NHS trusts, primary care networks, and other NHS providers within the neighbourhood.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > NHS Provider Coordination`
+
+## Source metadata
+
+- **EA key:** `CSVBEE03F21`
+- **Parent EA key:** `CSV076EC7E9`
+

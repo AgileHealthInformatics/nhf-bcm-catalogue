@@ -1,0 +1,31 @@
+---
+title: "AN.1.2.1 NHS Number Resolution"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.2.1  
+**Level:** 4  
+**Domain:** Access and Navigation  
+**Parent:** [Registration and Identity Resolution](../capabilities/AN.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to resolve patient identity to a verified NHS Number across all participating systems and organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Registration and Identity Resolution > NHS Number Resolution`
+
+## Source metadata
+
+- **EA key:** `CSV7ECDE579`
+- **Parent EA key:** `CSVC0812475`
+

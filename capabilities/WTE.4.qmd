@@ -1,0 +1,33 @@
+---
+title: "WTE.4 Staff Experience Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.4  
+**Level:** 2  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce and Team Enablement](../capabilities/WTE.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to understand and respond to staff experience, supporting wellbeing, retention, and sustainable working patterns.
+
+## Child capabilities
+
+- [WTE.4.1 Workload Monitoring](../capabilities/WTE.4.1.qmd)
+- [WTE.4.2 Staff Feedback](../capabilities/WTE.4.2.qmd)
+- [WTE.4.3 Retention and Wellbeing](../capabilities/WTE.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Staff Experience Management`
+
+## Source metadata
+
+- **EA key:** `CSV9460E65B`
+- **Parent EA key:** `CSV3797E9C3`
+

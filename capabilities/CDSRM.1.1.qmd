@@ -1,0 +1,31 @@
+---
+title: "CDSRM.1.1 Clinical Guideline Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.1  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Decision Support](../capabilities/CDSRM.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to embed current clinical guidelines into decision support tools accessible at the point of care.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > Clinical Guideline Integration`
+
+## Source metadata
+
+- **EA key:** `CSVCCC2C5D4`
+- **Parent EA key:** `CSV51BC84CE`
+

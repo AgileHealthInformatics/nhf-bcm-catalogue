@@ -1,0 +1,34 @@
+---
+title: "AN Access and Navigation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN  
+**Level:** 1  
+**Domain:** Access and Navigation  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to ensure that patients can reach the right neighbourhood service through the right channel at the right time.
+
+## Child capabilities
+
+- [AN.1 Patient Access Management](../capabilities/AN.1.qmd)
+- [AN.2 Triage and Routing](../capabilities/AN.2.qmd)
+- [AN.3 Referral Management](../capabilities/AN.3.qmd)
+- [AN.4 Service Navigation](../capabilities/AN.4.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation`
+
+## Source metadata
+
+- **EA key:** `CSVD3FEC53A`
+- **Parent EA key:** `CSV6F3E7788`
+

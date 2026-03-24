@@ -1,0 +1,31 @@
+---
+title: "PHM.2.3 Identification of High-Risk Individuals"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.2.3  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Risk Stratification](../capabilities/PHM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to translate risk scores into actionable lists presented to clinical teams in formats that support care planning.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Risk Stratification > Identification of High-Risk Individuals`
+
+## Source metadata
+
+- **EA key:** `CSVFD9696E4`
+- **Parent EA key:** `CSV4B81A5E4`
+

@@ -1,0 +1,32 @@
+---
+title: "CCD.5.3 Admission Avoidance Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.5.3  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Discharge and Step-Down Coordination](../capabilities/CCD.5.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to coordinate community-based alternatives to hospital admission for patients whose needs can be met outside acute settings.
+
+## Child capabilities
+
+- [CCD.5.3.1 Urgent Community Response Coordination](../capabilities/CCD.5.3.1.qmd)
+- [CCD.5.3.2 Virtual Ward Management](../capabilities/CCD.5.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Discharge and Step-Down Coordination > Admission Avoidance Coordination`
+
+## Source metadata
+
+- **EA key:** `CSVE845A4A5`
+- **Parent EA key:** `CSV824ACE64`
+

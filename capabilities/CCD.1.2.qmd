@@ -1,0 +1,31 @@
+---
+title: "CCD.1.2 Case Review Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.1.2  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Integrated Neighbourhood Team Operation](../capabilities/CCD.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct structured multi-disciplinary case reviews with agreed actions tracked to completion.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Integrated Neighbourhood Team Operation > Case Review Coordination`
+
+## Source metadata
+
+- **EA key:** `CSV857C8086`
+- **Parent EA key:** `CSV7D1A2517`
+

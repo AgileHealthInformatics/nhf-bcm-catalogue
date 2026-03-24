@@ -1,0 +1,33 @@
+---
+title: "DIM.1.1 Interoperability"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.1.1  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Acquisition and Integration](../capabilities/DIM.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to exchange data between systems using recognised standards, achieving syntactic and structural compatibility.
+
+## Child capabilities
+
+- [DIM.1.1.1 FHIR-Based Exchange](../capabilities/DIM.1.1.1.qmd)
+- [DIM.1.1.2 API Management](../capabilities/DIM.1.1.2.qmd)
+- [DIM.1.1.3 Legacy Messaging Support](../capabilities/DIM.1.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Acquisition and Integration > Interoperability`
+
+## Source metadata
+
+- **EA key:** `CSV0AE91E48`
+- **Parent EA key:** `CSV3B854131`
+

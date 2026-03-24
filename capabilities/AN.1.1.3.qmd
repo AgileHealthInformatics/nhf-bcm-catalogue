@@ -1,0 +1,31 @@
+---
+title: "AN.1.1.3 In-Person Access"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.1.3  
+**Level:** 4  
+**Domain:** Access and Navigation  
+**Parent:** [Multi-Channel Access](../capabilities/AN.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to provide walk-in and scheduled face-to-face access at neighbourhood health centres and other appropriate locations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Multi-Channel Access > In-Person Access`
+
+## Source metadata
+
+- **EA key:** `CSV8D5D461E`
+- **Parent EA key:** `CSVA004DE33`
+

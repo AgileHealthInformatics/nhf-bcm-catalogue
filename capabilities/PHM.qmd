@@ -1,0 +1,34 @@
+---
+title: "PHM Population Health Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM  
+**Level:** 1  
+**Domain:** Population Health Management  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to understand, segment, and proactively manage the health of a defined neighbourhood population, providing the foundation for risk-stratified, preventative care.
+
+## Child capabilities
+
+- [PHM.1 Cohort Definition and Management](../capabilities/PHM.1.qmd)
+- [PHM.2 Risk Stratification](../capabilities/PHM.2.qmd)
+- [PHM.3 Preventative Care Management](../capabilities/PHM.3.qmd)
+- [PHM.4 Population Monitoring](../capabilities/PHM.4.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management`
+
+## Source metadata
+
+- **EA key:** `CSV1D2E508C`
+- **Parent EA key:** `CSV6F3E7788`
+

@@ -1,0 +1,31 @@
+---
+title: "DIM.4.1 Data Access Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.4.1  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Sharing and Access Control](../capabilities/DIM.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to control who can access what data under what circumstances, applying role-based and purpose-based controls.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Sharing and Access Control > Data Access Management`
+
+## Source metadata
+
+- **EA key:** `CSV51CC5C30`
+- **Parent EA key:** `CSV96C46A4E`
+

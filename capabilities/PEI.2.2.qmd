@@ -1,0 +1,31 @@
+---
+title: "PEI.2.2 Health and Social Care Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.2.2  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Service Integration](../capabilities/PEI.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to integrate health and social care around individuals and populations, bridging different professional cultures and data regimes.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Service Integration > Health and Social Care Integration`
+
+## Source metadata
+
+- **EA key:** `CSV57CBFE3A`
+- **Parent EA key:** `CSVD7B1364A`
+

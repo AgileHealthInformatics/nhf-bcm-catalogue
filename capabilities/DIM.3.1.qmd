@@ -1,0 +1,32 @@
+---
+title: "DIM.3.1 Clinical Definition Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.1  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Semantic and Metadata Management](../capabilities/DIM.3.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to create, maintain, and govern the clinical definitions that underpin data collection, analysis, and decision-making.
+
+## Child capabilities
+
+- [DIM.3.1.1 Definition Authoring and Review](../capabilities/DIM.3.1.1.qmd)
+- [DIM.3.1.2 Definition Versioning](../capabilities/DIM.3.1.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Clinical Definition Management`
+
+## Source metadata
+
+- **EA key:** `CSV183C36B0`
+- **Parent EA key:** `CSVABF7539E`
+

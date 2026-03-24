@@ -1,0 +1,31 @@
+---
+title: "GAI.3.3 Data Accountability"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.3.3  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Data Governance](../capabilities/GAI.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to establish clear accountability for data quality and integrity, with defined escalation when standards are not met.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Data Governance > Data Accountability`
+
+## Source metadata
+
+- **EA key:** `CSVB28D846F`
+- **Parent EA key:** `CSVE6D1D07B`
+

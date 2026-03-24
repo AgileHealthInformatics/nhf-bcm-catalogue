@@ -1,0 +1,31 @@
+---
+title: "CRA.3.1 Cost Analysis"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.3.1  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Financial Management](../capabilities/CRA.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to understand the cost structure of neighbourhood services at a granular level.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Financial Management > Cost Analysis`
+
+## Source metadata
+
+- **EA key:** `CSV98A4AFE9`
+- **Parent EA key:** `CSV4372EB6E`
+

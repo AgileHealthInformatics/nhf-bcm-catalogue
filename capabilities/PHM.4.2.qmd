@@ -1,0 +1,31 @@
+---
+title: "PHM.4.2 Inequality Identification"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.4.2  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Population Monitoring](../capabilities/PHM.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to detect and quantify health inequalities across demographic, geographic, and socioeconomic dimensions.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Population Monitoring > Inequality Identification`
+
+## Source metadata
+
+- **EA key:** `CSV538FF3F9`
+- **Parent EA key:** `CSVC3492249`
+

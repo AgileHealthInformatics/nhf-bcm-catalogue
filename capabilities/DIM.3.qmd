@@ -1,0 +1,35 @@
+---
+title: "DIM.3 Semantic and Metadata Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3  
+**Level:** 2  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data and Intelligence Management](../capabilities/DIM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The most critical capability gap. Encompasses clinical definition management, terminology governance, value set management, metadata registry operation, and lineage tracking.
+
+## Child capabilities
+
+- [DIM.3.1 Clinical Definition Management](../capabilities/DIM.3.1.qmd)
+- [DIM.3.2 Terminology Governance](../capabilities/DIM.3.2.qmd)
+- [DIM.3.3 Value Set and Code Set Management](../capabilities/DIM.3.3.qmd)
+- [DIM.3.4 Metadata Registry Management](../capabilities/DIM.3.4.qmd)
+- [DIM.3.5 Data Lineage and Provenance Tracking](../capabilities/DIM.3.5.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management`
+
+## Source metadata
+
+- **EA key:** `CSVABF7539E`
+- **Parent EA key:** `CSV751E39E3`
+

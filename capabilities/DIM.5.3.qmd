@@ -1,0 +1,31 @@
+---
+title: "DIM.5.3 Performance and Outcome Reporting"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.5.3  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Analytics and Insight](../capabilities/DIM.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to produce regular reports on service performance and health outcomes for accountability and improvement.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Analytics and Insight > Performance and Outcome Reporting`
+
+## Source metadata
+
+- **EA key:** `CSV7D76E9C2`
+- **Parent EA key:** `CSV36236D7F`
+

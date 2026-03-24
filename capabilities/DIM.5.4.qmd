@@ -1,0 +1,31 @@
+---
+title: "DIM.5.4 Predictive Modelling"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.5.4  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Analytics and Insight](../capabilities/DIM.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to develop and apply predictive models that forecast demand, identify risks, and support proactive resource allocation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Analytics and Insight > Predictive Modelling`
+
+## Source metadata
+
+- **EA key:** `CSV34A91B29`
+- **Parent EA key:** `CSV36236D7F`
+

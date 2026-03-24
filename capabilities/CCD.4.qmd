@@ -1,0 +1,33 @@
+---
+title: "CCD.4 Episode and Pathway Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.4  
+**Level:** 2  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Coordination and Delivery](../capabilities/CCD.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to define episodes of care, orchestrate pathways across settings, and maintain continuity between primary, community, and acute services.
+
+## Child capabilities
+
+- [CCD.4.1 Episode Definition and Tracking](../capabilities/CCD.4.1.qmd)
+- [CCD.4.2 Pathway Orchestration](../capabilities/CCD.4.2.qmd)
+- [CCD.4.3 Cross-Setting Continuity](../capabilities/CCD.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Episode and Pathway Management`
+
+## Source metadata
+
+- **EA key:** `CSV7E42BD43`
+- **Parent EA key:** `CSVE6ACB58C`
+

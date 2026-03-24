@@ -1,0 +1,33 @@
+---
+title: "AN.1.1 Multi-Channel Access"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.1  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Patient Access Management](../capabilities/AN.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to offer access to neighbourhood services through digital, telephone, and in-person channels.
+
+## Child capabilities
+
+- [AN.1.1.1 Digital Access](../capabilities/AN.1.1.1.qmd)
+- [AN.1.1.2 Telephone Access](../capabilities/AN.1.1.2.qmd)
+- [AN.1.1.3 In-Person Access](../capabilities/AN.1.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Multi-Channel Access`
+
+## Source metadata
+
+- **EA key:** `CSVA004DE33`
+- **Parent EA key:** `CSV05124404`
+

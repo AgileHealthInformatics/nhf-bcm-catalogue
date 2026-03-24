@@ -1,0 +1,31 @@
+---
+title: "DIM.4.2 Consent and Permissions Handling"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.4.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Sharing and Access Control](../capabilities/DIM.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to record, manage, and enforce patient consent and data-sharing permissions across organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Sharing and Access Control > Consent and Permissions Handling`
+
+## Source metadata
+
+- **EA key:** `CSV094DD901`
+- **Parent EA key:** `CSV96C46A4E`
+

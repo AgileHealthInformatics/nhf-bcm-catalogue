@@ -1,0 +1,34 @@
+---
+title: "DIM.5 Analytics and Insight"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.5  
+**Level:** 2  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data and Intelligence Management](../capabilities/DIM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to transform integrated data into actionable intelligence through analytics, reporting, and predictive modelling.
+
+## Child capabilities
+
+- [DIM.5.1 Population Health Analytics](../capabilities/DIM.5.1.qmd)
+- [DIM.5.2 Risk Stratification Analytics](../capabilities/DIM.5.2.qmd)
+- [DIM.5.3 Performance and Outcome Reporting](../capabilities/DIM.5.3.qmd)
+- [DIM.5.4 Predictive Modelling](../capabilities/DIM.5.4.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Analytics and Insight`
+
+## Source metadata
+
+- **EA key:** `CSV36236D7F`
+- **Parent EA key:** `CSV751E39E3`
+

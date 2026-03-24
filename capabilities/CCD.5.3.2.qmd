@@ -1,0 +1,31 @@
+---
+title: "CCD.5.3.2 Virtual Ward Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.5.3.2  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Admission Avoidance Coordination](../capabilities/CCD.5.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to manage patients in virtual ward settings as an alternative to or step-down from acute hospital admission.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Discharge and Step-Down Coordination > Admission Avoidance Coordination > Virtual Ward Management`
+
+## Source metadata
+
+- **EA key:** `CSVCF6882C6`
+- **Parent EA key:** `CSVE845A4A5`
+

@@ -1,0 +1,33 @@
+---
+title: "CRA.2 Outcome-Based Contracting"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.2  
+**Level:** 2  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Commissioning and Resource Allocation](../capabilities/CRA.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to define, measure, and monitor outcomes within contracts that incentivise prevention and improved health results.
+
+## Child capabilities
+
+- [CRA.2.1 Outcome Definition](../capabilities/CRA.2.1.qmd)
+- [CRA.2.2 Performance Measurement](../capabilities/CRA.2.2.qmd)
+- [CRA.2.3 Contract Monitoring](../capabilities/CRA.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Outcome-Based Contracting`
+
+## Source metadata
+
+- **EA key:** `CSV781C3C87`
+- **Parent EA key:** `CSVEB46ECD1`
+

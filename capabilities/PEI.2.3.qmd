@@ -1,0 +1,31 @@
+---
+title: "PEI.2.3 Preventative and Public Health Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.2.3  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Service Integration](../capabilities/PEI.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to embed preventative and public health interventions within neighbourhood service delivery.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Service Integration > Preventative and Public Health Integration`
+
+## Source metadata
+
+- **EA key:** `CSVDA13859D`
+- **Parent EA key:** `CSVD7B1364A`
+

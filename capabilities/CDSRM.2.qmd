@@ -1,0 +1,33 @@
+---
+title: "CDSRM.2 Risk Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.2  
+**Level:** 2  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Clinical Decision Support and Risk Management](../capabilities/CDSRM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to conduct continuous assessment of patient risk, detect deterioration, and trigger alerting and escalation.
+
+## Child capabilities
+
+- [CDSRM.2.1 Continuous Risk Assessment](../capabilities/CDSRM.2.1.qmd)
+- [CDSRM.2.2 Deterioration Detection](../capabilities/CDSRM.2.2.qmd)
+- [CDSRM.2.3 Alerting and Escalation](../capabilities/CDSRM.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Risk Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSV70AC3E44`
+- **Parent EA key:** `CSV90ADCF86`
+

@@ -1,0 +1,33 @@
+---
+title: "DIM.6 Information Presentation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.6  
+**Level:** 2  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data and Intelligence Management](../capabilities/DIM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to present data and insights to clinical, managerial, and strategic audiences in formats supporting effective decisions.
+
+## Child capabilities
+
+- [DIM.6.1 Dashboards and Visualisation](../capabilities/DIM.6.1.qmd)
+- [DIM.6.2 Operational Reporting](../capabilities/DIM.6.2.qmd)
+- [DIM.6.3 Decision Support Interfaces](../capabilities/DIM.6.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Information Presentation`
+
+## Source metadata
+
+- **EA key:** `CSVD880596B`
+- **Parent EA key:** `CSV751E39E3`
+

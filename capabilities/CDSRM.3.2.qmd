@@ -1,0 +1,31 @@
+---
+title: "CDSRM.3.2 Incident Detection"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.3.2  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Safety Management](../capabilities/CDSRM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to identify clinical safety incidents through reporting systems, data analysis, and pattern recognition.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Safety Management > Incident Detection`
+
+## Source metadata
+
+- **EA key:** `CSV1F379C4A`
+- **Parent EA key:** `CSV5984CDFB`
+

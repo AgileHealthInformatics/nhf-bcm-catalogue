@@ -1,0 +1,31 @@
+---
+title: "GAI.4.3 Benchmarking"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.4.3  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Performance Management](../capabilities/GAI.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to compare neighbourhood performance against peers and national standards.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Performance Management > Benchmarking`
+
+## Source metadata
+
+- **EA key:** `CSV71522885`
+- **Parent EA key:** `CSV7B8B8141`
+

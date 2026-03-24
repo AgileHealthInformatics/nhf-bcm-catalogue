@@ -1,0 +1,31 @@
+---
+title: "WTE.2.3 Workflow Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.2.3  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Team Collaboration](../capabilities/WTE.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to coordinate clinical and administrative workflows so that activities are sequenced appropriately.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Team Collaboration > Workflow Coordination`
+
+## Source metadata
+
+- **EA key:** `CSV9AFD3E74`
+- **Parent EA key:** `CSV04E4749F`
+

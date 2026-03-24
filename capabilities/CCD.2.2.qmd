@@ -1,0 +1,32 @@
+---
+title: "CCD.2.2 Multi-Organisation Care Plan Alignment"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.2.2  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Plan Management](../capabilities/CCD.2.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to ensure care plans are semantically consistent and interpretable across organisational boundaries.
+
+## Child capabilities
+
+- [CCD.2.2.1 Shared Goal Definition](../capabilities/CCD.2.2.1.qmd)
+- [CCD.2.2.2 Escalation Criteria Alignment](../capabilities/CCD.2.2.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Care Plan Management > Multi-Organisation Care Plan Alignment`
+
+## Source metadata
+
+- **EA key:** `CSV1B7F3740`
+- **Parent EA key:** `CSVBD976142`
+

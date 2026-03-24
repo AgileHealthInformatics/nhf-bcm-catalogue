@@ -1,0 +1,31 @@
+---
+title: "GAI.2.1.2 DSP Toolkit Compliance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.2.1.2  
+**Level:** 4  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Legal Compliance](../capabilities/GAI.2.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain compliance with the Data Security and Protection Toolkit across all neighbourhood organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Information Governance > Legal Compliance > DSP Toolkit Compliance`
+
+## Source metadata
+
+- **EA key:** `CSV38E0D715`
+- **Parent EA key:** `CSV172E0F1E`
+

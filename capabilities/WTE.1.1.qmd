@@ -1,0 +1,31 @@
+---
+title: "WTE.1.1 Workforce Demand Forecasting"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.1.1  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce Planning](../capabilities/WTE.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to model future workforce requirements based on population health need and expected care delivery changes.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Planning > Workforce Demand Forecasting`
+
+## Source metadata
+
+- **EA key:** `CSVD3EAB155`
+- **Parent EA key:** `CSV67FEFC30`
+

@@ -1,0 +1,31 @@
+---
+title: "CRA.3.3 Financial Performance Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.3.3  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Financial Management](../capabilities/CRA.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to track financial performance against budget, identifying variances and supporting corrective action.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Financial Management > Financial Performance Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSVAB9095B2`
+- **Parent EA key:** `CSV4372EB6E`
+

@@ -1,0 +1,31 @@
+---
+title: "DIM.1.1.1 FHIR-Based Exchange"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.1.1.1  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Interoperability](../capabilities/DIM.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to implement and operate FHIR-based data exchange between neighbourhood systems, including resource profiling and validation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Acquisition and Integration > Interoperability > FHIR-Based Exchange`
+
+## Source metadata
+
+- **EA key:** `CSV9D3F20CD`
+- **Parent EA key:** `CSV0AE91E48`
+

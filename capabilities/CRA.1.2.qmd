@@ -1,0 +1,31 @@
+---
+title: "CRA.1.2 Service Model Design"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.1.2  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Population-Based Commissioning](../capabilities/CRA.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to design service configurations that address assessed population needs within available resources.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Population-Based Commissioning > Service Model Design`
+
+## Source metadata
+
+- **EA key:** `CSV036B6128`
+- **Parent EA key:** `CSV07ACE232`
+

@@ -1,0 +1,33 @@
+---
+title: "DIM.2 Data Quality Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.2  
+**Level:** 2  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data and Intelligence Management](../capabilities/DIM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to validate data, monitor completeness and timeliness, and resolve quality issues, assessing fitness for specific purposes.
+
+## Child capabilities
+
+- [DIM.2.1 Data Validation](../capabilities/DIM.2.1.qmd)
+- [DIM.2.2 Completeness and Timeliness Monitoring](../capabilities/DIM.2.2.qmd)
+- [DIM.2.3 Data Quality Issue Resolution](../capabilities/DIM.2.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Quality Management`
+
+## Source metadata
+
+- **EA key:** `CSV2B3920CD`
+- **Parent EA key:** `CSV751E39E3`
+

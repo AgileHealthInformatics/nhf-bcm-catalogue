@@ -1,0 +1,32 @@
+---
+title: "DIM.3.2 Terminology Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Semantic and Metadata Management](../capabilities/DIM.3.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to govern the use of clinical terminologies such as SNOMED CT, ensuring consistent coding and interpretation.
+
+## Child capabilities
+
+- [DIM.3.2.1 SNOMED CT Governance](../capabilities/DIM.3.2.1.qmd)
+- [DIM.3.2.2 Cross-Terminology Mapping](../capabilities/DIM.3.2.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Terminology Governance`
+
+## Source metadata
+
+- **EA key:** `CSVCE416803`
+- **Parent EA key:** `CSVABF7539E`
+

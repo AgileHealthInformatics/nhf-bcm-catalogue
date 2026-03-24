@@ -1,0 +1,31 @@
+---
+title: "PHM.1.2.2 Cross-System Register Reconciliation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.2.2  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Maintain Population Registers](../capabilities/PHM.1.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to reconcile population register entries across multiple source systems, resolving duplicates and conflicts.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Maintain Population Registers > Cross-System Register Reconciliation`
+
+## Source metadata
+
+- **EA key:** `CSV9D94E42C`
+- **Parent EA key:** `CSVC3640822`
+

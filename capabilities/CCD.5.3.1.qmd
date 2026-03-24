@@ -1,0 +1,31 @@
+---
+title: "CCD.5.3.1 Urgent Community Response Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.5.3.1  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Admission Avoidance Coordination](../capabilities/CCD.5.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to mobilise urgent community response services as an alternative to acute admission for appropriate patients.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Discharge and Step-Down Coordination > Admission Avoidance Coordination > Urgent Community Response Coordination`
+
+## Source metadata
+
+- **EA key:** `CSVD4BC843E`
+- **Parent EA key:** `CSVE845A4A5`
+

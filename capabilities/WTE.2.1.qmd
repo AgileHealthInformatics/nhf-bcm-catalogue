@@ -1,0 +1,31 @@
+---
+title: "WTE.2.1 MDT Communication"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.2.1  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Team Collaboration](../capabilities/WTE.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to enable structured and informal communication between multi-disciplinary team members across organisational boundaries.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Team Collaboration > MDT Communication`
+
+## Source metadata
+
+- **EA key:** `CSV9557ABC0`
+- **Parent EA key:** `CSV04E4749F`
+

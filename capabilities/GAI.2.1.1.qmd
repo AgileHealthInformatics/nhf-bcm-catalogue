@@ -1,0 +1,31 @@
+---
+title: "GAI.2.1.1 GDPR Compliance Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.2.1.1  
+**Level:** 4  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Legal Compliance](../capabilities/GAI.2.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure that all neighbourhood data processing activities comply with the UK General Data Protection Regulation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Information Governance > Legal Compliance > GDPR Compliance Management`
+
+## Source metadata
+
+- **EA key:** `CSV01DA1544`
+- **Parent EA key:** `CSV172E0F1E`
+

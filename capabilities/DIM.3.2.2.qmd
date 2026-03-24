@@ -1,0 +1,31 @@
+---
+title: "DIM.3.2.2 Cross-Terminology Mapping"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.2.2  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Terminology Governance](../capabilities/DIM.3.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain and govern mappings between different terminology systems used across neighbourhood partners.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Terminology Governance > Cross-Terminology Mapping`
+
+## Source metadata
+
+- **EA key:** `CSV3A2CAA4B`
+- **Parent EA key:** `CSVCE416803`
+

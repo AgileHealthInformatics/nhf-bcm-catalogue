@@ -1,0 +1,32 @@
+---
+title: "DIM.2.3 Data Quality Issue Resolution"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.2.3  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Quality Management](../capabilities/DIM.2.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to investigate, resolve, and prevent recurrence of data quality issues with clear accountability.
+
+## Child capabilities
+
+- [DIM.2.3.1 Root Cause Analysis](../capabilities/DIM.2.3.1.qmd)
+- [DIM.2.3.2 Quality Improvement Tracking](../capabilities/DIM.2.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Quality Management > Data Quality Issue Resolution`
+
+## Source metadata
+
+- **EA key:** `CSV85DEBB01`
+- **Parent EA key:** `CSV2B3920CD`
+

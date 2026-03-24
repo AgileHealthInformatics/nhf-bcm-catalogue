@@ -1,0 +1,32 @@
+---
+title: "GAI.2.1 Legal Compliance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.2.1  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Information Governance](../capabilities/GAI.2.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to maintain compliance with data protection legislation including GDPR and the DSP Toolkit.
+
+## Child capabilities
+
+- [GAI.2.1.1 GDPR Compliance Management](../capabilities/GAI.2.1.1.qmd)
+- [GAI.2.1.2 DSP Toolkit Compliance](../capabilities/GAI.2.1.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Information Governance > Legal Compliance`
+
+## Source metadata
+
+- **EA key:** `CSV172E0F1E`
+- **Parent EA key:** `CSV80A95E3B`
+

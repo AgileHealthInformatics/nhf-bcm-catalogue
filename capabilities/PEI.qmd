@@ -1,0 +1,33 @@
+---
+title: "PEI Partner and Ecosystem Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI  
+**Level:** 1  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to collaborate with local authorities, the voluntary sector, and other public services to deliver neighbourhood health as a multi-agency endeavour.
+
+## Child capabilities
+
+- [PEI.1 Cross-Organisational Collaboration](../capabilities/PEI.1.qmd)
+- [PEI.2 Service Integration](../capabilities/PEI.2.qmd)
+- [PEI.3 Partner Governance](../capabilities/PEI.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration`
+
+## Source metadata
+
+- **EA key:** `CSVBCBA71AF`
+- **Parent EA key:** `CSV6F3E7788`
+

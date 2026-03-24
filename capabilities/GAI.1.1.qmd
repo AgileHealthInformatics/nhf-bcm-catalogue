@@ -1,0 +1,31 @@
+---
+title: "GAI.1.1 Clinical Safety Assurance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.1.1  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Clinical and Operational Governance](../capabilities/GAI.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to provide systematic assurance that clinical services delivered within the neighbourhood are safe.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Clinical and Operational Governance > Clinical Safety Assurance`
+
+## Source metadata
+
+- **EA key:** `CSV7B6A49D5`
+- **Parent EA key:** `CSV30AC618A`
+

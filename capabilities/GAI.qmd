@@ -1,0 +1,35 @@
+---
+title: "GAI Governance Assurance and Improvement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI  
+**Level:** 1  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to govern neighbourhood health through clinical governance, information governance, data governance, performance management, and continuous improvement.
+
+## Child capabilities
+
+- [GAI.1 Clinical and Operational Governance](../capabilities/GAI.1.qmd)
+- [GAI.2 Information Governance](../capabilities/GAI.2.qmd)
+- [GAI.3 Data Governance](../capabilities/GAI.3.qmd)
+- [GAI.4 Performance Management](../capabilities/GAI.4.qmd)
+- [GAI.5 Continuous Improvement](../capabilities/GAI.5.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement`
+
+## Source metadata
+
+- **EA key:** `CSV9BF1B0DD`
+- **Parent EA key:** `CSV6F3E7788`
+

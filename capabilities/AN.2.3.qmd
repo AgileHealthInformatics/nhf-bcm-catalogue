@@ -1,0 +1,31 @@
+---
+title: "AN.2.3 Demand Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.2.3  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Triage and Routing](../capabilities/AN.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to monitor, forecast, and manage demand for neighbourhood services, balancing capacity against presenting need.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Triage and Routing > Demand Management`
+
+## Source metadata
+
+- **EA key:** `CSV4BC648AD`
+- **Parent EA key:** `CSV827D259F`
+

@@ -1,0 +1,32 @@
+---
+title: "CCD.1.1 MDT Formation and Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.1.1  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Integrated Neighbourhood Team Operation](../capabilities/CCD.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to compose multi-disciplinary teams with appropriate skill mixes and manage team membership as needs evolve.
+
+## Child capabilities
+
+- [CCD.1.1.1 Team Composition Design](../capabilities/CCD.1.1.1.qmd)
+- [CCD.1.1.2 Cross-Organisational Team Governance](../capabilities/CCD.1.1.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Integrated Neighbourhood Team Operation > MDT Formation and Management`
+
+## Source metadata
+
+- **EA key:** `CSV19947D6A`
+- **Parent EA key:** `CSV7D1A2517`
+

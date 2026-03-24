@@ -1,0 +1,31 @@
+---
+title: "CCD.3.3.1 Clinical Context Preservation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.3.3.1  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Handover and Transition Management](../capabilities/CCD.3.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure that critical clinical context is communicated and preserved when care responsibility transfers between parties.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Responsibility and Continuity Management > Handover and Transition Management > Clinical Context Preservation`
+
+## Source metadata
+
+- **EA key:** `CSV8559F2AC`
+- **Parent EA key:** `CSVC5D97725`
+

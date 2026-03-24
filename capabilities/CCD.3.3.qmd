@@ -1,0 +1,32 @@
+---
+title: "CCD.3.3 Handover and Transition Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.3.3  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Responsibility and Continuity Management](../capabilities/CCD.3.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to manage the safe transfer of care responsibility between professionals, teams, or organisations.
+
+## Child capabilities
+
+- [CCD.3.3.1 Clinical Context Preservation](../capabilities/CCD.3.3.1.qmd)
+- [CCD.3.3.2 Transition Risk Assessment](../capabilities/CCD.3.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Responsibility and Continuity Management > Handover and Transition Management`
+
+## Source metadata
+
+- **EA key:** `CSVC5D97725`
+- **Parent EA key:** `CSV9500D14D`
+

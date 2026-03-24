@@ -1,0 +1,35 @@
+---
+title: "Neighbourhood Health Framework Business Capability Catalogue"
+---
+
+This site publishes the Business Capability Model as a searchable catalogue derived from the cleaned export.
+
+## Model scope
+
+The overarching set of business capabilities required to deliver neighbourhood-level health services across England, constructed around enduring capability rather than organisational form.
+
+## How to use this catalogue
+
+Use the sidebar or search to navigate the hierarchy. Each capability page includes:
+
+- the hierarchical identifier
+- its parent capability
+- its child capabilities
+- a narrative description
+- the full path within the model
+
+## Top-level domains
+
+- [Population Health Management](capabilities/PHM.qmd)
+- [Care Coordination and Delivery](capabilities/CCD.qmd)
+- [Access and Navigation](capabilities/AN.qmd)
+- [Clinical Decision Support and Risk Management](capabilities/CDSRM.qmd)
+- [Commissioning and Resource Allocation](capabilities/CRA.qmd)
+- [Workforce and Team Enablement](capabilities/WTE.qmd)
+- [Partner and Ecosystem Integration](capabilities/PEI.qmd)
+- [Data and Intelligence Management](capabilities/DIM.qmd)
+- [Governance Assurance and Improvement](capabilities/GAI.qmd)
+
+## Source data
+
+The catalogue is generated from `data/capabilities.csv`.

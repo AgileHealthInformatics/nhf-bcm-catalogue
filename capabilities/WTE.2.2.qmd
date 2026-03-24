@@ -1,0 +1,31 @@
+---
+title: "WTE.2.2 Shared Task Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.2.2  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Team Collaboration](../capabilities/WTE.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to assign, track, and coordinate tasks across team members from different organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Team Collaboration > Shared Task Management`
+
+## Source metadata
+
+- **EA key:** `CSVD00413FE`
+- **Parent EA key:** `CSV04E4749F`
+

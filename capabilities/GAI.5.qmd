@@ -1,0 +1,33 @@
+---
+title: "GAI.5 Continuous Improvement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.5  
+**Level:** 2  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Governance Assurance and Improvement](../capabilities/GAI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to learn and adapt through feedback, evaluation, and change management.
+
+## Child capabilities
+
+- [GAI.5.1 Feedback Loops](../capabilities/GAI.5.1.qmd)
+- [GAI.5.2 Service Evaluation](../capabilities/GAI.5.2.qmd)
+- [GAI.5.3 Change Management](../capabilities/GAI.5.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Continuous Improvement`
+
+## Source metadata
+
+- **EA key:** `CSV25EF24B6`
+- **Parent EA key:** `CSV9BF1B0DD`
+

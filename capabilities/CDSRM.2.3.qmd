@@ -1,0 +1,31 @@
+---
+title: "CDSRM.2.3 Alerting and Escalation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.2.3  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Risk Monitoring](../capabilities/CDSRM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to generate alerts when risk thresholds are breached and escalate through defined pathways.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Risk Monitoring > Alerting and Escalation`
+
+## Source metadata
+
+- **EA key:** `CSV69903AC5`
+- **Parent EA key:** `CSV70AC3E44`
+

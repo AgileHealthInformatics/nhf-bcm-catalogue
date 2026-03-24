@@ -1,0 +1,31 @@
+---
+title: "CRA.4.1 Service Capacity Planning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.4.1  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Resource Optimisation](../capabilities/CRA.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to forecast required capacity based on population need, seasonal variation, and expected demand growth.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Resource Optimisation > Service Capacity Planning`
+
+## Source metadata
+
+- **EA key:** `CSV2A7D4628`
+- **Parent EA key:** `CSV4A215FCA`
+

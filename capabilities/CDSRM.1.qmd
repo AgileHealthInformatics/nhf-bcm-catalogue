@@ -1,0 +1,33 @@
+---
+title: "CDSRM.1 Decision Support"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1  
+**Level:** 2  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Clinical Decision Support and Risk Management](../capabilities/CDSRM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to provide clinicians with evidence-based guidance, alerts, and AI-assisted recommendations integrated into clinical workflows.
+
+## Child capabilities
+
+- [CDSRM.1.1 Clinical Guideline Integration](../capabilities/CDSRM.1.1.qmd)
+- [CDSRM.1.2 Alerts and Prompts](../capabilities/CDSRM.1.2.qmd)
+- [CDSRM.1.3 AI-Assisted Decision Support](../capabilities/CDSRM.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support`
+
+## Source metadata
+
+- **EA key:** `CSV51BC84CE`
+- **Parent EA key:** `CSV90ADCF86`
+

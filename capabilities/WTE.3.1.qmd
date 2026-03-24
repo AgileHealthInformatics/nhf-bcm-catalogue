@@ -1,0 +1,31 @@
+---
+title: "WTE.3.1 Training and Education"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.3.1  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce Development](../capabilities/WTE.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to deliver structured training that equips professionals with the clinical and operational skills required.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Development > Training and Education`
+
+## Source metadata
+
+- **EA key:** `CSV661120AB`
+- **Parent EA key:** `CSV6D759C93`
+

@@ -1,0 +1,33 @@
+---
+title: "AN.4 Service Navigation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.4  
+**Level:** 2  
+**Domain:** Access and Navigation  
+**Parent:** [Access and Navigation](../capabilities/AN.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to help patients and professionals find the right services through directories, pathway guidance, and assisted navigation.
+
+## Child capabilities
+
+- [AN.4.1 Service Directory Management](../capabilities/AN.4.1.qmd)
+- [AN.4.2 Pathway-Based Navigation](../capabilities/AN.4.2.qmd)
+- [AN.4.3 Assisted Navigation for Complex Needs](../capabilities/AN.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Service Navigation`
+
+## Source metadata
+
+- **EA key:** `CSV7FEB42EE`
+- **Parent EA key:** `CSVD3FEC53A`
+

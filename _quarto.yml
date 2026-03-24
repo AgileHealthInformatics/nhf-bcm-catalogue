@@ -1,0 +1,253 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: Neighbourhood Health Framework Business Capability Catalogue
+  search: true
+  navbar:
+    left:
+    - href: index.qmd
+      text: Home
+    - href: catalogue.qmd
+      text: Full catalogue
+  sidebar:
+  - title: Capability catalogue
+    style: docked
+    search: true
+    contents:
+    - index.qmd
+    - catalogue.qmd
+    - section: Population Health Management
+      contents:
+      - capabilities/PHM.qmd
+      - capabilities/PHM.1.qmd
+      - capabilities/PHM.1.1.qmd
+      - capabilities/PHM.1.1.1.qmd
+      - capabilities/PHM.1.1.2.qmd
+      - capabilities/PHM.1.1.3.qmd
+      - capabilities/PHM.1.1.4.qmd
+      - capabilities/PHM.1.2.qmd
+      - capabilities/PHM.1.2.1.qmd
+      - capabilities/PHM.1.2.2.qmd
+      - capabilities/PHM.1.3.qmd
+      - capabilities/PHM.2.qmd
+      - capabilities/PHM.2.1.qmd
+      - capabilities/PHM.2.1.1.qmd
+      - capabilities/PHM.2.1.2.qmd
+      - capabilities/PHM.2.2.qmd
+      - capabilities/PHM.2.3.qmd
+      - capabilities/PHM.3.qmd
+      - capabilities/PHM.3.1.qmd
+      - capabilities/PHM.3.2.qmd
+      - capabilities/PHM.3.3.qmd
+      - capabilities/PHM.3.3.1.qmd
+      - capabilities/PHM.3.3.2.qmd
+      - capabilities/PHM.4.qmd
+      - capabilities/PHM.4.1.qmd
+      - capabilities/PHM.4.2.qmd
+      - capabilities/PHM.4.3.qmd
+    - section: Care Coordination and Delivery
+      contents:
+      - capabilities/CCD.qmd
+      - capabilities/CCD.1.qmd
+      - capabilities/CCD.1.1.qmd
+      - capabilities/CCD.1.1.1.qmd
+      - capabilities/CCD.1.1.2.qmd
+      - capabilities/CCD.1.2.qmd
+      - capabilities/CCD.1.3.qmd
+      - capabilities/CCD.2.qmd
+      - capabilities/CCD.2.1.qmd
+      - capabilities/CCD.2.2.qmd
+      - capabilities/CCD.2.2.1.qmd
+      - capabilities/CCD.2.2.2.qmd
+      - capabilities/CCD.2.3.qmd
+      - capabilities/CCD.3.qmd
+      - capabilities/CCD.3.1.qmd
+      - capabilities/CCD.3.2.qmd
+      - capabilities/CCD.3.3.qmd
+      - capabilities/CCD.3.3.1.qmd
+      - capabilities/CCD.3.3.2.qmd
+      - capabilities/CCD.4.qmd
+      - capabilities/CCD.4.1.qmd
+      - capabilities/CCD.4.2.qmd
+      - capabilities/CCD.4.3.qmd
+      - capabilities/CCD.5.qmd
+      - capabilities/CCD.5.1.qmd
+      - capabilities/CCD.5.2.qmd
+      - capabilities/CCD.5.3.qmd
+      - capabilities/CCD.5.3.1.qmd
+      - capabilities/CCD.5.3.2.qmd
+    - section: Access and Navigation
+      contents:
+      - capabilities/AN.qmd
+      - capabilities/AN.1.qmd
+      - capabilities/AN.1.1.qmd
+      - capabilities/AN.1.1.1.qmd
+      - capabilities/AN.1.1.2.qmd
+      - capabilities/AN.1.1.3.qmd
+      - capabilities/AN.1.2.qmd
+      - capabilities/AN.1.2.1.qmd
+      - capabilities/AN.1.2.2.qmd
+      - capabilities/AN.1.3.qmd
+      - capabilities/AN.2.qmd
+      - capabilities/AN.2.1.qmd
+      - capabilities/AN.2.2.qmd
+      - capabilities/AN.2.3.qmd
+      - capabilities/AN.3.qmd
+      - capabilities/AN.3.1.qmd
+      - capabilities/AN.3.2.qmd
+      - capabilities/AN.3.3.qmd
+      - capabilities/AN.4.qmd
+      - capabilities/AN.4.1.qmd
+      - capabilities/AN.4.2.qmd
+      - capabilities/AN.4.3.qmd
+    - section: Clinical Decision Support and Risk Management
+      contents:
+      - capabilities/CDSRM.qmd
+      - capabilities/CDSRM.1.qmd
+      - capabilities/CDSRM.1.1.qmd
+      - capabilities/CDSRM.1.2.qmd
+      - capabilities/CDSRM.1.2.1.qmd
+      - capabilities/CDSRM.1.2.2.qmd
+      - capabilities/CDSRM.1.3.qmd
+      - capabilities/CDSRM.1.3.1.qmd
+      - capabilities/CDSRM.1.3.2.qmd
+      - capabilities/CDSRM.2.qmd
+      - capabilities/CDSRM.2.1.qmd
+      - capabilities/CDSRM.2.2.qmd
+      - capabilities/CDSRM.2.3.qmd
+      - capabilities/CDSRM.3.qmd
+      - capabilities/CDSRM.3.1.qmd
+      - capabilities/CDSRM.3.2.qmd
+      - capabilities/CDSRM.3.3.qmd
+    - section: Commissioning and Resource Allocation
+      contents:
+      - capabilities/CRA.qmd
+      - capabilities/CRA.1.qmd
+      - capabilities/CRA.1.1.qmd
+      - capabilities/CRA.1.2.qmd
+      - capabilities/CRA.1.3.qmd
+      - capabilities/CRA.2.qmd
+      - capabilities/CRA.2.1.qmd
+      - capabilities/CRA.2.2.qmd
+      - capabilities/CRA.2.3.qmd
+      - capabilities/CRA.3.qmd
+      - capabilities/CRA.3.1.qmd
+      - capabilities/CRA.3.2.qmd
+      - capabilities/CRA.3.3.qmd
+      - capabilities/CRA.4.qmd
+      - capabilities/CRA.4.1.qmd
+      - capabilities/CRA.4.2.qmd
+      - capabilities/CRA.4.3.qmd
+    - section: Workforce and Team Enablement
+      contents:
+      - capabilities/WTE.qmd
+      - capabilities/WTE.1.qmd
+      - capabilities/WTE.1.1.qmd
+      - capabilities/WTE.1.2.qmd
+      - capabilities/WTE.1.3.qmd
+      - capabilities/WTE.2.qmd
+      - capabilities/WTE.2.1.qmd
+      - capabilities/WTE.2.2.qmd
+      - capabilities/WTE.2.3.qmd
+      - capabilities/WTE.3.qmd
+      - capabilities/WTE.3.1.qmd
+      - capabilities/WTE.3.2.qmd
+      - capabilities/WTE.3.3.qmd
+      - capabilities/WTE.4.qmd
+      - capabilities/WTE.4.1.qmd
+      - capabilities/WTE.4.2.qmd
+      - capabilities/WTE.4.3.qmd
+    - section: Partner and Ecosystem Integration
+      contents:
+      - capabilities/PEI.qmd
+      - capabilities/PEI.1.qmd
+      - capabilities/PEI.1.1.qmd
+      - capabilities/PEI.1.2.qmd
+      - capabilities/PEI.1.2.1.qmd
+      - capabilities/PEI.1.2.2.qmd
+      - capabilities/PEI.1.3.qmd
+      - capabilities/PEI.1.3.1.qmd
+      - capabilities/PEI.1.3.2.qmd
+      - capabilities/PEI.2.qmd
+      - capabilities/PEI.2.1.qmd
+      - capabilities/PEI.2.2.qmd
+      - capabilities/PEI.2.3.qmd
+      - capabilities/PEI.3.qmd
+      - capabilities/PEI.3.1.qmd
+      - capabilities/PEI.3.2.qmd
+      - capabilities/PEI.3.3.qmd
+    - section: Data and Intelligence Management
+      contents:
+      - capabilities/DIM.qmd
+      - capabilities/DIM.1.qmd
+      - capabilities/DIM.1.1.qmd
+      - capabilities/DIM.1.1.1.qmd
+      - capabilities/DIM.1.1.2.qmd
+      - capabilities/DIM.1.1.3.qmd
+      - capabilities/DIM.1.2.qmd
+      - capabilities/DIM.1.3.qmd
+      - capabilities/DIM.2.qmd
+      - capabilities/DIM.2.1.qmd
+      - capabilities/DIM.2.2.qmd
+      - capabilities/DIM.2.3.qmd
+      - capabilities/DIM.2.3.1.qmd
+      - capabilities/DIM.2.3.2.qmd
+      - capabilities/DIM.3.qmd
+      - capabilities/DIM.3.1.qmd
+      - capabilities/DIM.3.1.1.qmd
+      - capabilities/DIM.3.1.2.qmd
+      - capabilities/DIM.3.2.qmd
+      - capabilities/DIM.3.2.1.qmd
+      - capabilities/DIM.3.2.2.qmd
+      - capabilities/DIM.3.3.qmd
+      - capabilities/DIM.3.4.qmd
+      - capabilities/DIM.3.4.1.qmd
+      - capabilities/DIM.3.4.2.qmd
+      - capabilities/DIM.3.5.qmd
+      - capabilities/DIM.4.qmd
+      - capabilities/DIM.4.1.qmd
+      - capabilities/DIM.4.2.qmd
+      - capabilities/DIM.4.3.qmd
+      - capabilities/DIM.5.qmd
+      - capabilities/DIM.5.1.qmd
+      - capabilities/DIM.5.2.qmd
+      - capabilities/DIM.5.3.qmd
+      - capabilities/DIM.5.4.qmd
+      - capabilities/DIM.6.qmd
+      - capabilities/DIM.6.1.qmd
+      - capabilities/DIM.6.2.qmd
+      - capabilities/DIM.6.3.qmd
+    - section: Governance Assurance and Improvement
+      contents:
+      - capabilities/GAI.qmd
+      - capabilities/GAI.1.qmd
+      - capabilities/GAI.1.1.qmd
+      - capabilities/GAI.1.2.qmd
+      - capabilities/GAI.2.qmd
+      - capabilities/GAI.2.1.qmd
+      - capabilities/GAI.2.1.1.qmd
+      - capabilities/GAI.2.1.2.qmd
+      - capabilities/GAI.2.2.qmd
+      - capabilities/GAI.2.3.qmd
+      - capabilities/GAI.3.qmd
+      - capabilities/GAI.3.1.qmd
+      - capabilities/GAI.3.2.qmd
+      - capabilities/GAI.3.3.qmd
+      - capabilities/GAI.4.qmd
+      - capabilities/GAI.4.1.qmd
+      - capabilities/GAI.4.2.qmd
+      - capabilities/GAI.4.3.qmd
+      - capabilities/GAI.5.qmd
+      - capabilities/GAI.5.1.qmd
+      - capabilities/GAI.5.2.qmd
+      - capabilities/GAI.5.3.qmd
+  page-navigation: true
+  reader-mode: true
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    code-fold: false
+    css: styles.css

@@ -1,0 +1,32 @@
+---
+title: "PHM.3.3 Early Intervention Tracking"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.3.3  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Preventative Care Management](../capabilities/PHM.3.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to monitor whether preventative actions have been delivered and whether they are producing the intended effects.
+
+## Child capabilities
+
+- [PHM.3.3.1 Intervention Delivery Monitoring](../capabilities/PHM.3.3.1.qmd)
+- [PHM.3.3.2 Intervention Effectiveness Assessment](../capabilities/PHM.3.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Preventative Care Management > Early Intervention Tracking`
+
+## Source metadata
+
+- **EA key:** `CSV36CBE7EC`
+- **Parent EA key:** `CSV9A8B2DAF`
+

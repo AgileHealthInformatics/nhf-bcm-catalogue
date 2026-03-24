@@ -1,0 +1,31 @@
+---
+title: "DIM.3.1.2 Definition Versioning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.1.2  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Clinical Definition Management](../capabilities/DIM.3.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to version clinical definitions over time, maintaining relationships between versions and supporting historical interpretation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Clinical Definition Management > Definition Versioning`
+
+## Source metadata
+
+- **EA key:** `CSVD71476FF`
+- **Parent EA key:** `CSV183C36B0`
+

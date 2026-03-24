@@ -1,0 +1,31 @@
+---
+title: "CDSRM.2.1 Continuous Risk Assessment"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.2.1  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Risk Monitoring](../capabilities/CDSRM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain ongoing assessment of patient risk, updating risk profiles as new information becomes available.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Risk Monitoring > Continuous Risk Assessment`
+
+## Source metadata
+
+- **EA key:** `CSVA49F2E09`
+- **Parent EA key:** `CSV70AC3E44`
+

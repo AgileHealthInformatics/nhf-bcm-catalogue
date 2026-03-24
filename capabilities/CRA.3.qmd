@@ -1,0 +1,33 @@
+---
+title: "CRA.3 Financial Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.3  
+**Level:** 2  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Commissioning and Resource Allocation](../capabilities/CRA.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to analyse costs, conduct activity-based costing, and monitor financial performance of neighbourhood health services.
+
+## Child capabilities
+
+- [CRA.3.1 Cost Analysis](../capabilities/CRA.3.1.qmd)
+- [CRA.3.2 Activity-Based Costing](../capabilities/CRA.3.2.qmd)
+- [CRA.3.3 Financial Performance Monitoring](../capabilities/CRA.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Financial Management`
+
+## Source metadata
+
+- **EA key:** `CSV4372EB6E`
+- **Parent EA key:** `CSVEB46ECD1`
+

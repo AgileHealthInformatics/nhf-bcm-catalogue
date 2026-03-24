@@ -1,0 +1,33 @@
+---
+title: "CCD.1 Integrated Neighbourhood Team Operation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.1  
+**Level:** 2  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Coordination and Delivery](../capabilities/CCD.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to form, manage, and sustain integrated neighbourhood teams comprising professionals from multiple disciplines and organisations.
+
+## Child capabilities
+
+- [CCD.1.1 MDT Formation and Management](../capabilities/CCD.1.1.qmd)
+- [CCD.1.2 Case Review Coordination](../capabilities/CCD.1.2.qmd)
+- [CCD.1.3 Role and Responsibility Assignment](../capabilities/CCD.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Integrated Neighbourhood Team Operation`
+
+## Source metadata
+
+- **EA key:** `CSV7D1A2517`
+- **Parent EA key:** `CSVE6ACB58C`
+

@@ -1,0 +1,31 @@
+---
+title: "WTE.1.3 Workforce Capacity Planning"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.1.3  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Workforce Planning](../capabilities/WTE.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to ensure that workforce numbers and working patterns align with expected service demand.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Workforce Planning > Workforce Capacity Planning`
+
+## Source metadata
+
+- **EA key:** `CSVACAA800A`
+- **Parent EA key:** `CSV67FEFC30`
+

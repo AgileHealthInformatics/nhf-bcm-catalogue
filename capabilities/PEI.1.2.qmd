@@ -1,0 +1,32 @@
+---
+title: "PEI.1.2 Local Authority Integration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.2  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Cross-Organisational Collaboration](../capabilities/PEI.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to integrate health services with local authority functions including social care, public health, housing, and community services.
+
+## Child capabilities
+
+- [PEI.1.2.1 Health and Social Care Data Bridging](../capabilities/PEI.1.2.1.qmd)
+- [PEI.1.2.2 Joint Assessment Coordination](../capabilities/PEI.1.2.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > Local Authority Integration`
+
+## Source metadata
+
+- **EA key:** `CSVC513A914`
+- **Parent EA key:** `CSV076EC7E9`
+

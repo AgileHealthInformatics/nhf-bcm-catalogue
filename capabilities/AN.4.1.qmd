@@ -1,0 +1,31 @@
+---
+title: "AN.4.1 Service Directory Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.4.1  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Service Navigation](../capabilities/AN.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain accurate, current directories of neighbourhood services including eligibility criteria and availability.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Service Navigation > Service Directory Management`
+
+## Source metadata
+
+- **EA key:** `CSV6E4CB017`
+- **Parent EA key:** `CSV7FEB42EE`
+

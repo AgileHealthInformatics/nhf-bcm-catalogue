@@ -1,0 +1,31 @@
+---
+title: "DIM.3.5 Data Lineage and Provenance Tracking"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.5  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Semantic and Metadata Management](../capabilities/DIM.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to trace the origin, transformation, and movement of data across systems, enabling trustworthiness assessment.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Data Lineage and Provenance Tracking`
+
+## Source metadata
+
+- **EA key:** `CSVC099027F`
+- **Parent EA key:** `CSVABF7539E`
+

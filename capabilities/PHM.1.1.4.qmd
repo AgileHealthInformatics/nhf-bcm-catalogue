@@ -1,0 +1,31 @@
+---
+title: "PHM.1.1.4 Mental Health Cohort Definition"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.1.4  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Define Priority Populations](../capabilities/PHM.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define mental health cohorts using clinical criteria that span primary, community, and secondary mental health services.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Define Priority Populations > Mental Health Cohort Definition`
+
+## Source metadata
+
+- **EA key:** `CSV53604507`
+- **Parent EA key:** `CSV87D47015`
+

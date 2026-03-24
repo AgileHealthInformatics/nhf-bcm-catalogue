@@ -1,0 +1,31 @@
+---
+title: "GAI.3.2 Data Stewardship"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.3.2  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Data Governance](../capabilities/GAI.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to assign and sustain named stewardship responsibility for data domains, ensuring every critical dataset has an accountable owner.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Data Governance > Data Stewardship`
+
+## Source metadata
+
+- **EA key:** `CSV0AF03742`
+- **Parent EA key:** `CSVE6D1D07B`
+

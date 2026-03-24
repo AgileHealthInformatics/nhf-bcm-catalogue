@@ -1,0 +1,31 @@
+---
+title: "GAI.5.3 Change Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.5.3  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Continuous Improvement](../capabilities/GAI.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to plan, implement, and embed changes to neighbourhood services in a controlled and sustainable manner.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Continuous Improvement > Change Management`
+
+## Source metadata
+
+- **EA key:** `CSVE3A15FE8`
+- **Parent EA key:** `CSV25EF24B6`
+

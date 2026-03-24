@@ -1,0 +1,31 @@
+---
+title: "AN.3.3 Inter-Organisation Referral Coordination"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.3.3  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Referral Management](../capabilities/AN.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to manage referrals that cross organisational boundaries, preserving semantic consistency and clinical context.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Referral Management > Inter-Organisation Referral Coordination`
+
+## Source metadata
+
+- **EA key:** `CSV269C8E04`
+- **Parent EA key:** `CSV93076A7A`
+

@@ -1,0 +1,32 @@
+---
+title: "CDSRM.1.2 Alerts and Prompts"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.2  
+**Level:** 3  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Decision Support](../capabilities/CDSRM.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to generate clinically relevant alerts based on patient data, supporting timely intervention and reducing omission risk.
+
+## Child capabilities
+
+- [CDSRM.1.2.1 Alert Threshold Management](../capabilities/CDSRM.1.2.1.qmd)
+- [CDSRM.1.2.2 Alert Delivery and Acknowledgement](../capabilities/CDSRM.1.2.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > Alerts and Prompts`
+
+## Source metadata
+
+- **EA key:** `CSVB094D76B`
+- **Parent EA key:** `CSV51BC84CE`
+

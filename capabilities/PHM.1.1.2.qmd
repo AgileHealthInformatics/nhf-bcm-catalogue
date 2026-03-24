@@ -1,0 +1,31 @@
+---
+title: "PHM.1.1.2 Long-Term Conditions Cohort Definition"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.1.2  
+**Level:** 4  
+**Domain:** Population Health Management  
+**Parent:** [Define Priority Populations](../capabilities/PHM.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define cohorts for long-term conditions including CVD, diabetes, COPD, and dementia, using consistent diagnostic and severity criteria.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Define Priority Populations > Long-Term Conditions Cohort Definition`
+
+## Source metadata
+
+- **EA key:** `CSVA5B2631D`
+- **Parent EA key:** `CSV87D47015`
+

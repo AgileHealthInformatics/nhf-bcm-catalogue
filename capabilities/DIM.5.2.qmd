@@ -1,0 +1,31 @@
+---
+title: "DIM.5.2 Risk Stratification Analytics"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.5.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Analytics and Insight](../capabilities/DIM.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct analytical work underpinning risk stratification, including model development and validation.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Analytics and Insight > Risk Stratification Analytics`
+
+## Source metadata
+
+- **EA key:** `CSV93209138`
+- **Parent EA key:** `CSV36236D7F`
+

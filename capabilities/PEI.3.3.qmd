@@ -1,0 +1,31 @@
+---
+title: "PEI.3.3 Partnership Agreements"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.3.3  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner Governance](../capabilities/PEI.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to develop and maintain formal agreements governing partnership terms between organisations.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Partner Governance > Partnership Agreements`
+
+## Source metadata
+
+- **EA key:** `CSVDF9C8E97`
+- **Parent EA key:** `CSV04C416D8`
+

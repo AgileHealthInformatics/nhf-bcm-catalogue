@@ -1,0 +1,33 @@
+---
+title: "PHM.4 Population Monitoring"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.4  
+**Level:** 2  
+**Domain:** Population Health Management  
+**Parent:** [Population Health Management](../capabilities/PHM.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to conduct ongoing surveillance of neighbourhood population health, identifying trends and monitoring outcomes over time.
+
+## Child capabilities
+
+- [PHM.4.1 Health Trend Analysis](../capabilities/PHM.4.1.qmd)
+- [PHM.4.2 Inequality Identification](../capabilities/PHM.4.2.qmd)
+- [PHM.4.3 Outcomes Monitoring at Population Level](../capabilities/PHM.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Population Monitoring`
+
+## Source metadata
+
+- **EA key:** `CSVC3492249`
+- **Parent EA key:** `CSV1D2E508C`
+

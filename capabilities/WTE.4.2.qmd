@@ -1,0 +1,31 @@
+---
+title: "WTE.4.2 Staff Feedback"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.4.2  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Staff Experience Management](../capabilities/WTE.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to collect, analyse, and act on feedback from neighbourhood health staff.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Staff Experience Management > Staff Feedback`
+
+## Source metadata
+
+- **EA key:** `CSV685112BB`
+- **Parent EA key:** `CSV9460E65B`
+

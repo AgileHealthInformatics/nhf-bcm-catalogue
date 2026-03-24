@@ -1,0 +1,31 @@
+---
+title: "CDSRM.1.3.1 AI Model Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM.1.3.1  
+**Level:** 4  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [AI-Assisted Decision Support](../capabilities/CDSRM.1.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to govern the selection, validation, deployment, and ongoing monitoring of AI models used in clinical decision support.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management > Decision Support > AI-Assisted Decision Support > AI Model Governance`
+
+## Source metadata
+
+- **EA key:** `CSV963B375C`
+- **Parent EA key:** `CSV0A72DD5F`
+

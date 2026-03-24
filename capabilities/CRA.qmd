@@ -1,0 +1,34 @@
+---
+title: "CRA Commissioning and Resource Allocation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA  
+**Level:** 1  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to design, fund, and manage neighbourhood health services through population-based commissioning, outcome-based contracting, and resource optimisation.
+
+## Child capabilities
+
+- [CRA.1 Population-Based Commissioning](../capabilities/CRA.1.qmd)
+- [CRA.2 Outcome-Based Contracting](../capabilities/CRA.2.qmd)
+- [CRA.3 Financial Management](../capabilities/CRA.3.qmd)
+- [CRA.4 Resource Optimisation](../capabilities/CRA.4.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation`
+
+## Source metadata
+
+- **EA key:** `CSVEB46ECD1`
+- **Parent EA key:** `CSV6F3E7788`
+

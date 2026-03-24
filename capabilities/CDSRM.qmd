@@ -1,0 +1,33 @@
+---
+title: "CDSRM Clinical Decision Support and Risk Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CDSRM  
+**Level:** 1  
+**Domain:** Clinical Decision Support and Risk Management  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to support clinical decision-making at the point of care and manage clinical risk through monitoring, alerting, and safety management.
+
+## Child capabilities
+
+- [CDSRM.1 Decision Support](../capabilities/CDSRM.1.qmd)
+- [CDSRM.2 Risk Monitoring](../capabilities/CDSRM.2.qmd)
+- [CDSRM.3 Safety Management](../capabilities/CDSRM.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Clinical Decision Support and Risk Management`
+
+## Source metadata
+
+- **EA key:** `CSV90ADCF86`
+- **Parent EA key:** `CSV6F3E7788`
+

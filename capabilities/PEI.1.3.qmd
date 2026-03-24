@@ -1,0 +1,32 @@
+---
+title: "PEI.1.3 VCSE Engagement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1.3  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Cross-Organisational Collaboration](../capabilities/PEI.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to engage voluntary, community, and social enterprise organisations as active partners in neighbourhood health delivery.
+
+## Child capabilities
+
+- [PEI.1.3.1 VCSE Service Mapping](../capabilities/PEI.1.3.1.qmd)
+- [PEI.1.3.2 VCSE Referral and Feedback](../capabilities/PEI.1.3.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration > VCSE Engagement`
+
+## Source metadata
+
+- **EA key:** `CSVFC085551`
+- **Parent EA key:** `CSV076EC7E9`
+

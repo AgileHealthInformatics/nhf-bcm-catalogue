@@ -1,0 +1,32 @@
+---
+title: "PHM.1.2 Maintain Population Registers"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.1.2  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Cohort Definition and Management](../capabilities/PHM.1.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to maintain accurate, current registers of individuals within each defined cohort, updated as clinical status changes.
+
+## Child capabilities
+
+- [PHM.1.2.1 Register Currency Management](../capabilities/PHM.1.2.1.qmd)
+- [PHM.1.2.2 Cross-System Register Reconciliation](../capabilities/PHM.1.2.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Cohort Definition and Management > Maintain Population Registers`
+
+## Source metadata
+
+- **EA key:** `CSVC3640822`
+- **Parent EA key:** `CSVC56D8A8F`
+

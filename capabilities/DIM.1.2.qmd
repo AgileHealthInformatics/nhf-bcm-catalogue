@@ -1,0 +1,31 @@
+---
+title: "DIM.1.2 Data Ingestion from Source Systems"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.1.2  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Acquisition and Integration](../capabilities/DIM.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to extract and load data from diverse clinical, administrative, and social care systems.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Acquisition and Integration > Data Ingestion from Source Systems`
+
+## Source metadata
+
+- **EA key:** `CSV5366BE5A`
+- **Parent EA key:** `CSV3B854131`
+

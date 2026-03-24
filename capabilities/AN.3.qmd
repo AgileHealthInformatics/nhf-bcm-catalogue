@@ -1,0 +1,33 @@
+---
+title: "AN.3 Referral Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.3  
+**Level:** 2  
+**Domain:** Access and Navigation  
+**Parent:** [Access and Navigation](../capabilities/AN.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to create, route, track, and coordinate referrals between organisations and services.
+
+## Child capabilities
+
+- [AN.3.1 Referral Creation](../capabilities/AN.3.1.qmd)
+- [AN.3.2 Referral Routing and Tracking](../capabilities/AN.3.2.qmd)
+- [AN.3.3 Inter-Organisation Referral Coordination](../capabilities/AN.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Referral Management`
+
+## Source metadata
+
+- **EA key:** `CSV93076A7A`
+- **Parent EA key:** `CSVD3FEC53A`
+

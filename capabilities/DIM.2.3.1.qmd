@@ -1,0 +1,31 @@
+---
+title: "DIM.2.3.1 Root Cause Analysis"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.2.3.1  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Quality Issue Resolution](../capabilities/DIM.2.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to trace data quality failures to their source and to identify whether they are systemic or isolated.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Quality Management > Data Quality Issue Resolution > Root Cause Analysis`
+
+## Source metadata
+
+- **EA key:** `CSVC7E8E598`
+- **Parent EA key:** `CSV85DEBB01`
+

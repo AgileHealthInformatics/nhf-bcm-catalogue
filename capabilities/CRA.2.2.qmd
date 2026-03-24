@@ -1,0 +1,31 @@
+---
+title: "CRA.2.2 Performance Measurement"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.2.2  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Outcome-Based Contracting](../capabilities/CRA.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to measure provider performance against contracted outcomes using reliable, comparable data.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Outcome-Based Contracting > Performance Measurement`
+
+## Source metadata
+
+- **EA key:** `CSV44811F52`
+- **Parent EA key:** `CSV781C3C87`
+

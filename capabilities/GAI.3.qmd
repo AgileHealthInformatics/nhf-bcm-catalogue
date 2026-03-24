@@ -1,0 +1,33 @@
+---
+title: "GAI.3 Data Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.3  
+**Level:** 2  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Governance Assurance and Improvement](../capabilities/GAI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to ensure data fitness for purpose through standards enforcement, stewardship, and accountability. Separated from information governance: IG asks whether data may be shared; data governance asks whether it should be trusted.
+
+## Child capabilities
+
+- [GAI.3.1 Data Standards Enforcement](../capabilities/GAI.3.1.qmd)
+- [GAI.3.2 Data Stewardship](../capabilities/GAI.3.2.qmd)
+- [GAI.3.3 Data Accountability](../capabilities/GAI.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Data Governance`
+
+## Source metadata
+
+- **EA key:** `CSVE6D1D07B`
+- **Parent EA key:** `CSV9BF1B0DD`
+

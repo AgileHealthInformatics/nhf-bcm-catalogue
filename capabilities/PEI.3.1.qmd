@@ -1,0 +1,31 @@
+---
+title: "PEI.3.1 Joint Decision-Making Structures"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.3.1  
+**Level:** 3  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner Governance](../capabilities/PEI.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to establish governance forums where different organisations can make binding decisions about neighbourhood health.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Partner Governance > Joint Decision-Making Structures`
+
+## Source metadata
+
+- **EA key:** `CSV00CFC11D`
+- **Parent EA key:** `CSV04C416D8`
+

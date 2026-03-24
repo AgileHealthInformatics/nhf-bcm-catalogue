@@ -1,0 +1,31 @@
+---
+title: "GAI.4.1 KPI Definition"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.4.1  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Performance Management](../capabilities/GAI.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to define key performance indicators that are clinically meaningful, consistently measurable, and aligned with objectives.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Performance Management > KPI Definition`
+
+## Source metadata
+
+- **EA key:** `CSVAEC08B20`
+- **Parent EA key:** `CSV7B8B8141`
+

@@ -1,0 +1,31 @@
+---
+title: "DIM.3.4.1 Registry Curation and Stewardship"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.4.1  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Metadata Registry Management](../capabilities/DIM.3.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to curate registry content through defined stewardship processes, ensuring entries remain current and authoritative.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Metadata Registry Management > Registry Curation and Stewardship`
+
+## Source metadata
+
+- **EA key:** `CSV211226D2`
+- **Parent EA key:** `CSV6A0EB4DF`
+

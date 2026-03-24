@@ -1,0 +1,36 @@
+---
+title: "DIM Data and Intelligence Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM  
+**Level:** 1  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The critical architectural layer underpinning all other domains. Encompasses data acquisition, quality, semantic governance, sharing, analytics, and presentation.
+
+## Child capabilities
+
+- [DIM.1 Data Acquisition and Integration](../capabilities/DIM.1.qmd)
+- [DIM.2 Data Quality Management](../capabilities/DIM.2.qmd)
+- [DIM.3 Semantic and Metadata Management](../capabilities/DIM.3.qmd)
+- [DIM.4 Data Sharing and Access Control](../capabilities/DIM.4.qmd)
+- [DIM.5 Analytics and Insight](../capabilities/DIM.5.qmd)
+- [DIM.6 Information Presentation](../capabilities/DIM.6.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management`
+
+## Source metadata
+
+- **EA key:** `CSV751E39E3`
+- **Parent EA key:** `CSV6F3E7788`
+

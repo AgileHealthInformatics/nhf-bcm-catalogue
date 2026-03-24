@@ -1,0 +1,31 @@
+---
+title: "DIM.2.1 Data Validation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.2.1  
+**Level:** 3  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Data Quality Management](../capabilities/DIM.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to apply validation rules at the point of entry, exchange, or integration, detecting errors before they propagate.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Data Quality Management > Data Validation`
+
+## Source metadata
+
+- **EA key:** `CSV62542429`
+- **Parent EA key:** `CSV2B3920CD`
+

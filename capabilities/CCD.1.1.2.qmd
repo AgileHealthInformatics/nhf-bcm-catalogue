@@ -1,0 +1,31 @@
+---
+title: "CCD.1.1.2 Cross-Organisational Team Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.1.1.2  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [MDT Formation and Management](../capabilities/CCD.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to establish governance arrangements that allow professionals from different organisations to operate as a single team.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Integrated Neighbourhood Team Operation > MDT Formation and Management > Cross-Organisational Team Governance`
+
+## Source metadata
+
+- **EA key:** `CSV0A06336F`
+- **Parent EA key:** `CSV19947D6A`
+

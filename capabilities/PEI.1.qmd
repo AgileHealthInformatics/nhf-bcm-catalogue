@@ -1,0 +1,33 @@
+---
+title: "PEI.1 Cross-Organisational Collaboration"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PEI.1  
+**Level:** 2  
+**Domain:** Partner and Ecosystem Integration  
+**Parent:** [Partner and Ecosystem Integration](../capabilities/PEI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to sustain operational collaboration between NHS providers, local authorities, and the voluntary and community sector.
+
+## Child capabilities
+
+- [PEI.1.1 NHS Provider Coordination](../capabilities/PEI.1.1.qmd)
+- [PEI.1.2 Local Authority Integration](../capabilities/PEI.1.2.qmd)
+- [PEI.1.3 VCSE Engagement](../capabilities/PEI.1.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Partner and Ecosystem Integration > Cross-Organisational Collaboration`
+
+## Source metadata
+
+- **EA key:** `CSV076EC7E9`
+- **Parent EA key:** `CSVBCBA71AF`
+

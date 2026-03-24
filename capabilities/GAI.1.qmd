@@ -1,0 +1,32 @@
+---
+title: "GAI.1 Clinical and Operational Governance"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.1  
+**Level:** 2  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Governance Assurance and Improvement](../capabilities/GAI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to ensure that neighbourhood care is delivered safely and in accordance with agreed standards.
+
+## Child capabilities
+
+- [GAI.1.1 Clinical Safety Assurance](../capabilities/GAI.1.1.qmd)
+- [GAI.1.2 Operational Policy Enforcement](../capabilities/GAI.1.2.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Clinical and Operational Governance`
+
+## Source metadata
+
+- **EA key:** `CSV30AC618A`
+- **Parent EA key:** `CSV9BF1B0DD`
+

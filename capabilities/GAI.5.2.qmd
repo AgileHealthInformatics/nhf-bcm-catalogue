@@ -1,0 +1,31 @@
+---
+title: "GAI.5.2 Service Evaluation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.5.2  
+**Level:** 3  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Continuous Improvement](../capabilities/GAI.5.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to conduct structured evaluations of neighbourhood services, assessing effectiveness and identifying improvement opportunities.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Continuous Improvement > Service Evaluation`
+
+## Source metadata
+
+- **EA key:** `CSV1D9921A2`
+- **Parent EA key:** `CSV25EF24B6`
+

@@ -1,0 +1,33 @@
+---
+title: "CCD.3 Responsibility and Continuity Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.3  
+**Level:** 2  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Care Coordination and Delivery](../capabilities/CCD.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to track care ownership, identify the responsible clinician, and manage transitions safely across professionals and organisations.
+
+## Child capabilities
+
+- [CCD.3.1 Responsible Clinician Identification](../capabilities/CCD.3.1.qmd)
+- [CCD.3.2 Care Ownership Tracking](../capabilities/CCD.3.2.qmd)
+- [CCD.3.3 Handover and Transition Management](../capabilities/CCD.3.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Responsibility and Continuity Management`
+
+## Source metadata
+
+- **EA key:** `CSV9500D14D`
+- **Parent EA key:** `CSVE6ACB58C`
+

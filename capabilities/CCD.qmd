@@ -1,0 +1,35 @@
+---
+title: "CCD Care Coordination and Delivery"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD  
+**Level:** 1  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Neighbourhood Health Framework](../capabilities/NHF.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The central organising capability of neighbourhood health, encompassing team operation, care planning, responsibility tracking, pathway management, and discharge coordination.
+
+## Child capabilities
+
+- [CCD.1 Integrated Neighbourhood Team Operation](../capabilities/CCD.1.qmd)
+- [CCD.2 Care Plan Management](../capabilities/CCD.2.qmd)
+- [CCD.3 Responsibility and Continuity Management](../capabilities/CCD.3.qmd)
+- [CCD.4 Episode and Pathway Management](../capabilities/CCD.4.qmd)
+- [CCD.5 Discharge and Step-Down Coordination](../capabilities/CCD.5.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery`
+
+## Source metadata
+
+- **EA key:** `CSVE6ACB58C`
+- **Parent EA key:** `CSV6F3E7788`
+

@@ -1,0 +1,31 @@
+---
+title: "PHM.4.1 Health Trend Analysis"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** PHM.4.1  
+**Level:** 3  
+**Domain:** Population Health Management  
+**Parent:** [Population Monitoring](../capabilities/PHM.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to analyse longitudinal population health data to identify emerging trends and shifts in disease burden.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Population Health Management > Population Monitoring > Health Trend Analysis`
+
+## Source metadata
+
+- **EA key:** `CSVC1875866`
+- **Parent EA key:** `CSVC3492249`
+

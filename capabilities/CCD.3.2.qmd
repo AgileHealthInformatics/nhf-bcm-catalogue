@@ -1,0 +1,31 @@
+---
+title: "CCD.3.2 Care Ownership Tracking"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.3.2  
+**Level:** 3  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Responsibility and Continuity Management](../capabilities/CCD.3.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to maintain a current record of who is responsible for each aspect of a patient's care, visible to the whole team.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Responsibility and Continuity Management > Care Ownership Tracking`
+
+## Source metadata
+
+- **EA key:** `CSV3CA243AF`
+- **Parent EA key:** `CSV9500D14D`
+

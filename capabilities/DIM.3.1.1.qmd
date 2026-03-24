@@ -1,0 +1,31 @@
+---
+title: "DIM.3.1.1 Definition Authoring and Review"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** DIM.3.1.1  
+**Level:** 4  
+**Domain:** Data and Intelligence Management  
+**Parent:** [Clinical Definition Management](../capabilities/DIM.3.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to author new clinical definitions through a structured governance process involving clinical and technical stakeholders.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Data and Intelligence Management > Semantic and Metadata Management > Clinical Definition Management > Definition Authoring and Review`
+
+## Source metadata
+
+- **EA key:** `CSV60B75AB3`
+- **Parent EA key:** `CSV183C36B0`
+

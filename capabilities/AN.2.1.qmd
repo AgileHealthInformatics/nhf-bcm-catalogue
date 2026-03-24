@@ -1,0 +1,31 @@
+---
+title: "AN.2.1 Clinical Triage"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.2.1  
+**Level:** 3  
+**Domain:** Access and Navigation  
+**Parent:** [Triage and Routing](../capabilities/AN.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to assess clinical urgency using structured protocols supported by access to relevant patient history.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Triage and Routing > Clinical Triage`
+
+## Source metadata
+
+- **EA key:** `CSVE07D6F9C`
+- **Parent EA key:** `CSV827D259F`
+

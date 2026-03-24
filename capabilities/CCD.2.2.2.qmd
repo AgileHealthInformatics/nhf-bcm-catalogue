@@ -1,0 +1,31 @@
+---
+title: "CCD.2.2.2 Escalation Criteria Alignment"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CCD.2.2.2  
+**Level:** 4  
+**Domain:** Care Coordination and Delivery  
+**Parent:** [Multi-Organisation Care Plan Alignment](../capabilities/CCD.2.2.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to agree and apply consistent escalation criteria across organisations so that triggers for intervention are not missed at boundaries.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Care Coordination and Delivery > Care Plan Management > Multi-Organisation Care Plan Alignment > Escalation Criteria Alignment`
+
+## Source metadata
+
+- **EA key:** `CSV8F55AC25`
+- **Parent EA key:** `CSV1B7F3740`
+

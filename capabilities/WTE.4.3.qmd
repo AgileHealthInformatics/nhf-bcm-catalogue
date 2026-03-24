@@ -1,0 +1,31 @@
+---
+title: "WTE.4.3 Retention and Wellbeing"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** WTE.4.3  
+**Level:** 3  
+**Domain:** Workforce and Team Enablement  
+**Parent:** [Staff Experience Management](../capabilities/WTE.4.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to implement measures that support workforce retention and staff wellbeing.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Workforce and Team Enablement > Staff Experience Management > Retention and Wellbeing`
+
+## Source metadata
+
+- **EA key:** `CSVF01AB265`
+- **Parent EA key:** `CSV9460E65B`
+

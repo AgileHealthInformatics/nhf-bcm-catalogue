@@ -1,0 +1,31 @@
+---
+title: "CRA.1.3 Budget Allocation"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** CRA.1.3  
+**Level:** 3  
+**Domain:** Commissioning and Resource Allocation  
+**Parent:** [Population-Based Commissioning](../capabilities/CRA.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to allocate financial resources to neighbourhood services based on population need, deprivation, and expected demand.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Commissioning and Resource Allocation > Population-Based Commissioning > Budget Allocation`
+
+## Source metadata
+
+- **EA key:** `CSV9E2F01C8`
+- **Parent EA key:** `CSV07ACE232`
+

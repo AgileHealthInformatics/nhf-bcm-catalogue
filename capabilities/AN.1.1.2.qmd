@@ -1,0 +1,31 @@
+---
+title: "AN.1.1.2 Telephone Access"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** AN.1.1.2  
+**Level:** 4  
+**Domain:** Access and Navigation  
+**Parent:** [Multi-Channel Access](../capabilities/AN.1.1.qmd)  
+**Has children:** No  
+
+</div>
+
+## Description
+
+The capability to provide responsive telephone-based access to neighbourhood services with appropriate clinical and administrative triage.
+
+## Child capabilities
+
+None.
+
+## Path
+
+`Neighbourhood Health Framework > Access and Navigation > Patient Access Management > Multi-Channel Access > Telephone Access`
+
+## Source metadata
+
+- **EA key:** `CSV7EAE2593`
+- **Parent EA key:** `CSVA004DE33`
+

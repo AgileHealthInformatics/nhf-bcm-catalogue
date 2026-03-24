@@ -1,0 +1,3 @@
+.table-compact td, .table-compact th { padding: 0.35rem 0.5rem; }
+.cap-meta { margin-bottom: 1rem; }
+.cap-meta strong { display: inline-block; min-width: 9rem; }

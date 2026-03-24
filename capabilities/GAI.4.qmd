@@ -1,0 +1,33 @@
+---
+title: "GAI.4 Performance Management"
+---
+
+<div class="cap-meta">
+
+**Capability ID:** GAI.4  
+**Level:** 2  
+**Domain:** Governance Assurance and Improvement  
+**Parent:** [Governance Assurance and Improvement](../capabilities/GAI.qmd)  
+**Has children:** Yes  
+
+</div>
+
+## Description
+
+The capability to define, monitor, and benchmark performance indicators for neighbourhood health services.
+
+## Child capabilities
+
+- [GAI.4.1 KPI Definition](../capabilities/GAI.4.1.qmd)
+- [GAI.4.2 Performance Monitoring](../capabilities/GAI.4.2.qmd)
+- [GAI.4.3 Benchmarking](../capabilities/GAI.4.3.qmd)
+
+## Path
+
+`Neighbourhood Health Framework > Governance Assurance and Improvement > Performance Management`
+
+## Source metadata
+
+- **EA key:** `CSV7B8B8141`
+- **Parent EA key:** `CSV9BF1B0DD`
+
